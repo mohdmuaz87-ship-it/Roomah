@@ -29,17 +29,31 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="space-y-3 text-small">
-          <p className="text-ink">Social</p>
-          <ul className="space-y-2 text-ink-soft">
-            {footer.social.map((item) => (
-              <li key={item.label}>
-                <Link href={item.href} className="text-brass hover:text-ink">
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
+        <div className="space-y-8 text-small">
+          <div className="space-y-3">
+            <p className="text-ink">Services</p>
+            <ul className="space-y-2 text-ink-soft">
+              {footer.serviceLinks.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className="text-brass hover:text-ink">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="space-y-3">
+            <p className="text-ink">Social</p>
+            <ul className="space-y-2 text-ink-soft">
+              {footer.social.map((item) => (
+                <li key={item.label}>
+                  <Link href={item.href} className="text-brass hover:text-ink">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     </footer>

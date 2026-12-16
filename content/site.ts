@@ -20,6 +20,12 @@ export const site: SiteContent = {
       "[SERVICE AREA]",
       "[SERVICE AREA]",
     ],
+    serviceLinks: [
+      { label: "Interior design", href: "/interior-design" },
+      { label: "Smart home", href: "/smart-home" },
+      { label: "Home lift", href: "/home-lift" },
+      { label: "Process", href: "/process" },
+    ],
     social: [
       { label: "[SOCIAL]", href: "#" },
       { label: "[SOCIAL]", href: "#" },

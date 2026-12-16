@@ -49,6 +49,14 @@ export function localBusinessJsonLd() {
           url: `${siteUrl}/smart-home`,
         },
       },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Home lift planning",
+          url: `${siteUrl}/home-lift`,
+        },
+      },
     ],
     contactPoint: {
       "@type": "ContactPoint",

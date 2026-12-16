@@ -17,6 +17,8 @@ export type SiteContent = {
     address: string;
     phone: string;
     serviceAreas: string[];
+    /** Secondary service links — keep primary nav lean. */
+    serviceLinks: NavLink[];
     social: SocialLink[];
   };
 };
@@ -50,6 +52,19 @@ export type Project = {
 export type PageIntro = {
   title: string;
   supporting: string;
+};
+
+export type ServicePageSection = {
+  heading: string;
+  body: string;
+};
+
+export type ServicePageContent = PageIntro & {
+  metaTitle: string;
+  metaDescription: string;
+  sections: ServicePageSection[];
+  images: ProjectImage[];
+  relatedLinks: NavLink[];
 };
 
 export type ContactFormContent = {
