@@ -110,48 +110,38 @@ export function Hero() {
                 priority={index === 0}
                 loading={index === 0 ? "eager" : "lazy"}
                 fetchPriority={index === 0 ? "high" : "auto"}
+                quality={85}
                 className="h-full w-full object-cover"
                 sizes="100vw"
               />
             </div>
           );
         })}
+        {/* Flat scrim for copy contrast — not a gradient */}
         <div className="absolute inset-0 bg-night/60" />
       </div>
 
       <div className="hero-enter relative z-10 mx-auto flex min-h-[100svh] max-w-[var(--max)] flex-col justify-end px-[var(--gutter)] pb-10 pt-28 md:pb-14">
-        <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
-          <div className="max-w-[34rem]">
-            <p className="mb-3 text-small text-glow-soft">{hero.placeholderNote}</p>
-            <h1
-              id={`${groupId}-heading`}
-              className="font-display text-h1 font-normal leading-[1.05] tracking-[-0.02em] text-glow"
-            >
-              {hero.headlineBefore}
-              <em className="italic">{hero.headlineItalic}</em>
-              {hero.headlineAfter}
-            </h1>
-            <p className="mt-5 max-w-[62ch] text-body text-glow-soft">{hero.supporting}</p>
-            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-              <Link
-                href={hero.primaryCta.href}
-                className="inline-flex min-h-11 items-center justify-center border border-glow bg-glow px-5 text-small text-night transition-colors duration-300 ease-[var(--ease)] hover:bg-transparent hover:text-glow"
-              >
-                {hero.primaryCta.label}
-              </Link>
-              <Link
-                href={hero.secondaryCta.href}
-                className="inline-flex min-h-11 items-center text-small text-brass-light transition-colors duration-300 ease-[var(--ease)] hover:text-glow"
-              >
-                {hero.secondaryCta.label}
-              </Link>
-            </div>
-          </div>
+        {/*
+          Mobile: note → H1 → scenes (below H1) → copy → CTAs
+          Desktop: left stack + scenes bottom-right
+        */}
+        <div className="grid gap-x-16 gap-y-5 lg:grid-cols-[minmax(0,34rem)_minmax(16rem,22rem)] lg:items-end">
+          <p className="text-small text-glow-soft lg:col-start-1">{hero.placeholderNote}</p>
 
-          <div className="w-full max-w-md lg:w-auto lg:shrink-0 lg:text-right">
+          <h1
+            id={`${groupId}-heading`}
+            className="font-display text-h1 font-normal leading-[1.05] tracking-[-0.02em] text-glow lg:col-start-1"
+          >
+            {hero.headlineBefore}
+            <em className="italic">{hero.headlineItalic}</em>
+            {hero.headlineAfter}
+          </h1>
+
+          <div className="min-w-0 lg:col-start-2 lg:row-start-1 lg:row-span-4 lg:self-end">
             <p
               id={`${groupId}-atmosphere`}
-              className="mb-4 text-small text-glow-soft lg:ml-auto lg:max-w-sm"
+              className="mb-3 text-small text-glow-soft lg:mb-4 lg:text-right"
             >
               {active?.caption}
             </p>
@@ -180,7 +170,7 @@ export function Hero() {
                     }`}
                     style={{
                       transitionTimingFunction: "var(--ease)",
-                      transitionDuration: "300ms",
+                      transitionDuration: reducedMotion ? "0ms" : "300ms",
                     }}
                     onClick={() => selectIndex(index)}
                     onKeyDown={(event) => onRadioKeyDown(event, index)}
@@ -190,6 +180,25 @@ export function Hero() {
                 );
               })}
             </div>
+          </div>
+
+          <p className="max-w-[62ch] text-body text-glow-soft lg:col-start-1">
+            {hero.supporting}
+          </p>
+
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3 lg:col-start-1">
+            <Link
+              href={hero.primaryCta.href}
+              className="inline-flex min-h-11 items-center justify-center border border-glow bg-glow px-5 text-small text-night transition-colors duration-300 ease-[var(--ease)] hover:bg-transparent hover:text-glow"
+            >
+              {hero.primaryCta.label}
+            </Link>
+            <Link
+              href={hero.secondaryCta.href}
+              className="inline-flex min-h-11 items-center text-small text-brass-light transition-colors duration-300 ease-[var(--ease)] hover:text-glow"
+            >
+              {hero.secondaryCta.label}
+            </Link>
           </div>
         </div>
       </div>

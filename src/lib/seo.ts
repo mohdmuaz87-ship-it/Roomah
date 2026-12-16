@@ -1,0 +1,65 @@
+import { home, site } from "../../content";
+
+const siteUrl = "https://example.com"; // [PLACEHOLDER] replace before publish
+
+export function localBusinessJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    name: site.brand,
+    description:
+      "Interior design and smart home studio for Malaysia. Placeholder until real brand facts exist.",
+    url: siteUrl,
+    telephone: site.footer.phone,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: site.footer.address,
+      addressCountry: "MY",
+    },
+    areaServed: site.footer.serviceAreas.map((area) => ({
+      "@type": "Place",
+      name: area,
+    })),
+    sameAs: site.footer.social.map((item) => item.href).filter((href) => href !== "#"),
+    makesOffer: [
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Interior design",
+          url: `${siteUrl}/interior-design`,
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Smart home",
+          url: `${siteUrl}/smart-home`,
+        },
+      },
+    ],
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer service",
+      telephone: site.footer.phone,
+      availableLanguage: ["en", "ms"],
+      url: home.closingCta.whatsappHref,
+    },
+  };
+}
+
+export function breadcrumbJsonLd(items: Array<{ name: string; path: string }>) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: `${siteUrl}${item.path}`,
+    })),
+  };
+}
+
+export { siteUrl };

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Hero } from "@/components/Hero";
 import {
   ClosingCtaSection,
@@ -9,6 +10,15 @@ import {
   ProofSection,
   SmartHomeSection,
 } from "@/components/home";
+import { site } from "../../content";
+
+export const metadata: Metadata = {
+  title: {
+    absolute: `${site.brand} · Homes designed around how you live`,
+  },
+  description:
+    "Interior design and smart home, planned together for Malaysia. Placeholder content only.",
+};
 
 export default function Home() {
   return (

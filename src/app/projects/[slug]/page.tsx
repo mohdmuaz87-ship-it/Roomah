@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
+import { JsonLd } from "@/components/JsonLd";
 import { PlaceholderImage } from "@/components/PlaceholderImage";
+import { breadcrumbJsonLd } from "@/lib/seo";
 import { projects, site } from "../../../../content";
 
 type Props = {
@@ -32,6 +34,13 @@ async function ProjectDetail({ params }: Props) {
 
   return (
     <article className="bg-stone text-ink">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Projects", path: "/projects" },
+          { name: project.name, path: `/projects/${project.slug}` },
+        ])}
+      />
       <div className="mx-auto max-w-[var(--max)] px-[var(--gutter)] pt-28 pb-section md:pt-32">
         <p className="text-small text-ink-soft">
           <Link href="/projects" className="text-brass hover:text-ink">
@@ -41,13 +50,14 @@ async function ProjectDetail({ params }: Props) {
           {project.name}
         </p>
 
-        <div className="mt-6 overflow-hidden rounded-[var(--radius)] bg-stone-2">
+        <div className="media-frame mt-6 bg-stone-2">
           <PlaceholderImage
             src={project.cover.src}
             alt={project.cover.alt}
             width={1600}
             height={1000}
             priority
+            sizes="100vw"
             className="aspect-[16/10] h-auto w-full object-cover"
           />
         </div>
@@ -66,12 +76,13 @@ async function ProjectDetail({ params }: Props) {
 
           <div>
             <h2 className="font-display text-h3 font-normal tracking-[-0.02em]">Floor plan</h2>
-            <div className="mt-4 overflow-hidden rounded-[var(--radius)] bg-stone-2">
+            <div className="media-frame mt-4 bg-stone-2">
               <PlaceholderImage
                 src={project.floorPlan.src}
                 alt={project.floorPlan.alt}
                 width={1200}
                 height={900}
+                sizes="(max-width: 1024px) 100vw, 40vw"
                 className="aspect-[4/3] h-auto w-full object-cover"
               />
             </div>
@@ -87,12 +98,13 @@ async function ProjectDetail({ params }: Props) {
           </h2>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2">
             {project.gallery.map((image) => (
-              <li key={image.src} className="overflow-hidden rounded-[var(--radius)] bg-stone-2">
+              <li key={image.src} className="media-frame bg-stone-2">
                 <PlaceholderImage
                   src={image.src}
                   alt={image.alt}
                   width={1200}
                   height={800}
+                  sizes="(max-width: 640px) 100vw, 50vw"
                   className="aspect-[16/10] h-auto w-full object-cover transition-transform duration-700 ease-[var(--ease)] hover:scale-[1.03] motion-reduce:transition-none motion-reduce:hover:scale-100"
                 />
               </li>

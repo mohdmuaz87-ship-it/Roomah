@@ -63,7 +63,7 @@ export function SmartHomeSection({ showIntro = true }: Props) {
             })}
           </ul>
 
-          <div className="sticky top-28 overflow-hidden rounded-[var(--radius)] bg-night-2">
+          <div className="media-frame sticky top-28 bg-night-2">
             {active ? (
               <PlaceholderImage
                 key={active.id}
@@ -71,6 +71,7 @@ export function SmartHomeSection({ showIntro = true }: Props) {
                 alt={active.image.alt}
                 width={1200}
                 height={800}
+                sizes="(max-width: 1024px) 100vw, 45vw"
                 className="aspect-[4/5] h-auto w-full object-cover"
               />
             ) : null}

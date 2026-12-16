@@ -62,11 +62,18 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
   }
 }
 
@@ -76,6 +83,13 @@ body {
   font-family: var(--font-body);
   font-size: var(--body);
   line-height: 1.6;
+  overflow-x: clip;
+  min-width: 0;
+}
+
+/* Floor: nothing smaller than --small (0.875rem) */
+html {
+  font-size: 100%;
 }
 
 :focus-visible {
@@ -84,8 +98,15 @@ body {
 }
 
 .bg-night :focus-visible,
-[class*="text-glow"] :focus-visible {
+.bg-night *:focus-visible,
+[class*="text-glow"]:focus-visible {
   outline-color: var(--brass-light);
+}
+
+/* Clip photo hover scales to their frames */
+.media-frame {
+  overflow: hidden;
+  border-radius: var(--radius);
 }
 
 @keyframes hero-enter {
