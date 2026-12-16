@@ -6,11 +6,11 @@ import type { HomeContent } from "./types";
  */
 export const home: HomeContent = {
   hero: {
-    headlineBefore: "Homes designed around ",
-    headlineItalic: "how you live",
-    headlineAfter: ".",
+    headlineBefore: "A considered ",
+    headlineItalic: "interior design company",
+    headlineAfter: " for Malaysian homes",
     supporting:
-      "Interior design and smart home, planned as one for homes across Malaysia.",
+      "Interior design and smart home, planned as one for homes and workplaces across Malaysia.",
     primaryCta: { label: "Start a project", href: "/contact" },
     secondaryCta: { label: "See projects", href: "/projects" },
     placeholderNote:
@@ -23,7 +23,7 @@ export const home: HomeContent = {
           "[SCENE] Lights ease up, curtains open, climate set for the start of the day.",
         image: {
           src: "/hero/morning.jpg",
-          alt: "Stand-in hero — Morning grade of one interior photo until real shoot (Unsplash)",
+          alt: "Living room by Roomah interior design company in Malaysia",
           isPlaceholder: true,
         },
       },
@@ -34,7 +34,7 @@ export const home: HomeContent = {
           "[SCENE] Focused light at the desk; living areas dim; climate holds steady.",
         image: {
           src: "/hero/work.jpg",
-          alt: "Stand-in hero — Work grade of one interior photo until real shoot (Unsplash)",
+          alt: "Styled open-plan home with stone finishes and warm lighting",
           isPlaceholder: true,
         },
       },
@@ -45,7 +45,7 @@ export const home: HomeContent = {
           "[SCENE] Warm table light, softer edges, climate tuned for the evening.",
         image: {
           src: "/hero/dinner.jpg",
-          alt: "Stand-in hero — Dinner grade of one interior photo until real shoot (Unsplash)",
+          alt: "Living room by Roomah interior design company in Malaysia",
           isPlaceholder: true,
         },
       },
@@ -56,7 +56,7 @@ export const home: HomeContent = {
           "[SCENE] Simulated presence, security armed, climate in away mode.",
         image: {
           src: "/hero/away.jpg",
-          alt: "Stand-in hero — Away grade of one interior photo until real shoot (Unsplash)",
+          alt: "Styled open-plan home with stone finishes and warm lighting",
           isPlaceholder: true,
         },
       },
@@ -64,7 +64,7 @@ export const home: HomeContent = {
   },
 
   need: {
-    heading: "What do you need?",
+    heading: "Interior design services shaped around how you live",
     supporting:
       "Start with design, make the home smart, or bring both together in one plan.",
     cards: [
@@ -108,7 +108,7 @@ export const home: HomeContent = {
   },
 
   projects: {
-    heading: "Selected projects",
+    heading: "Interior design Malaysia homeowners commission for lasting spaces",
     supporting:
       "A first look at how Roomah shapes interiors and smart homes — more named projects soon.",
     /** Home uneven grid: row 1 = 7+5, row 2 = 4+8 → four featured. */
@@ -172,7 +172,7 @@ export const home: HomeContent = {
   },
 
   process: {
-    heading: "Process",
+    heading: "Working with an interior design company Malaysia-wide",
     supporting:
       "[SUPPORTING] Order matters — who does what, and the usual duration as [DURATION].",
     steps: [

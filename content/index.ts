@@ -4,12 +4,13 @@ export { home } from "./home";
 export {
   aboutPage,
   contactForm,
-  homeLiftPage,
   interiorDesignPage,
   processPage,
   projectsPage,
   smartHomePage,
 } from "./pages";
+export { getSeoPage, seoPages, seoRouteSlugs } from "./seo-pages";
+export type { SeoPage } from "./seo-pages";
 export type {
   ClosingCtaContent,
   ContactFormContent,

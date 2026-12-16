@@ -25,6 +25,28 @@ export default function InteriorDesignPage() {
         >
           Start a project
         </Link>
+        <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-small">
+          <li>
+            <Link href="/interior-design-kl" className="text-brass hover:text-ink">
+              Interior design KL
+            </Link>
+          </li>
+          <li>
+            <Link href="/luxury-interior-design" className="text-brass hover:text-ink">
+              Luxury
+            </Link>
+          </li>
+          <li>
+            <Link href="/condo-interior-design" className="text-brass hover:text-ink">
+              Condo
+            </Link>
+          </li>
+          <li>
+            <Link href="/bungalow-interior-design" className="text-brass hover:text-ink">
+              Bungalow
+            </Link>
+          </li>
+        </ul>
       </div>
       <NeedSection />
       <ProcessSection />

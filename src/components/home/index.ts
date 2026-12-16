@@ -4,5 +4,6 @@ export { SmartHomeSection } from "./SmartHomeSection";
 export { ProcessSection } from "./ProcessSection";
 export { PricingSection } from "./PricingSection";
 export { ProofSection } from "./ProofSection";
+export { HomeExploreSection } from "./HomeExploreSection";
 export { FaqSection } from "./FaqSection";
 export { ClosingCtaSection } from "./ClosingCtaSection";

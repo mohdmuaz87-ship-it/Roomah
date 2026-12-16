@@ -21,10 +21,10 @@ export default function SmartHomePage() {
             Start a project
           </Link>
           <Link
-            href="/home-lift"
+            href="/smart-home-system"
             className="inline-flex min-h-11 items-center justify-center border border-stone-2 px-5 text-small text-ink transition-colors duration-300 ease-[var(--ease)] hover:border-ink"
           >
-            Home lift
+            Smart home system
           </Link>
         </div>
       </div>
@@ -35,12 +35,34 @@ export default function SmartHomePage() {
       >
         <div className="mx-auto max-w-[var(--max)] px-[var(--gutter)] py-14">
           <p className="max-w-[62ch] text-body text-ink-soft">
-            Planning a multi-level home? A lift can sit alongside smart access and
-            lighting — Roomah coordinates both with your interiors.
+            Dig into systems, KNX, curtains, and home lifts — or start with a clear
+            guide before you choose devices.
           </p>
-          <Link href="/home-lift" className="mt-4 inline-block text-brass hover:text-ink">
-            Explore home lifts
-          </Link>
+          <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-3">
+            <li>
+              <Link href="/smart-home-system" className="text-brass hover:text-ink">
+                Smart home system
+              </Link>
+            </li>
+            <li>
+              <Link href="/knx-smart-home" className="text-brass hover:text-ink">
+                KNX
+              </Link>
+            </li>
+            <li>
+              <Link href="/home-lift" className="text-brass hover:text-ink">
+                Home lift
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/guides/smart-home-devices"
+                className="text-brass hover:text-ink"
+              >
+                Devices guide
+              </Link>
+            </li>
+          </ul>
         </div>
       </nav>
     </div>

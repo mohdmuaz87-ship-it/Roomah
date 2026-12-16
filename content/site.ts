@@ -22,9 +22,11 @@ export const site: SiteContent = {
     ],
     serviceLinks: [
       { label: "Interior design", href: "/interior-design" },
-      { label: "Smart home", href: "/smart-home" },
+      { label: "Interior design KL", href: "/interior-design-kl" },
+      { label: "Luxury interiors", href: "/luxury-interior-design" },
+      { label: "Smart home system", href: "/smart-home-system" },
       { label: "Home lift", href: "/home-lift" },
-      { label: "Process", href: "/process" },
+      { label: "Guides", href: "/guides/smart-home-devices" },
     ],
     social: [
       { label: "[SOCIAL]", href: "#" },
