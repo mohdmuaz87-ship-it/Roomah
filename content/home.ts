@@ -219,34 +219,6 @@ export const home: HomeContent = {
     ],
   },
 
-  pricing: {
-    heading: "Pricing guide",
-    supporting:
-      "[SUPPORTING] Starting ranges by property type. Figures are placeholders — replace with real ranges before publish.",
-    tiers: [
-      {
-        propertyType: "Condo",
-        startingFrom: "RM [AMOUNT]",
-        note: "[NOTE] Scope and finishes vary — confirm on consultation.",
-      },
-      {
-        propertyType: "Terrace",
-        startingFrom: "RM [AMOUNT]",
-        note: "[NOTE] Scope and finishes vary — confirm on consultation.",
-      },
-      {
-        propertyType: "Semi-D",
-        startingFrom: "RM [AMOUNT]",
-        note: "[NOTE] Scope and finishes vary — confirm on consultation.",
-      },
-      {
-        propertyType: "Bungalow",
-        startingFrom: "RM [AMOUNT]",
-        note: "[NOTE] Scope and finishes vary — confirm on consultation.",
-      },
-    ],
-  },
-
   proof: {
     visible: false,
     quote: "[QUOTE] Hidden until a real client quote exists. Do not invent reviews.",

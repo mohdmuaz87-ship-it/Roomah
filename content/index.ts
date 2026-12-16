@@ -35,7 +35,6 @@ export type {
   NavLink,
   NeedCard,
   PageIntro,
-  PricingTier,
   ProcessStep,
   Project,
   ProjectImage,

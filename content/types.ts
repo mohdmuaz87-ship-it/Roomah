@@ -133,13 +133,6 @@ export type ProcessStep = {
   duration: string;
 };
 
-export type PricingTier = {
-  propertyType: string;
-  /** Always keep the bracketed token visible, e.g. `RM [AMOUNT]`. */
-  startingFrom: string;
-  note: string;
-};
-
 export type ProofContent = {
   /** Hide the Proof section until a real client quote exists. */
   visible: false;
@@ -178,11 +171,6 @@ export type HomeContent = {
     heading: string;
     supporting: string;
     steps: ProcessStep[];
-  };
-  pricing: {
-    heading: string;
-    supporting: string;
-    tiers: PricingTier[];
   };
   proof: ProofContent;
   faq: {

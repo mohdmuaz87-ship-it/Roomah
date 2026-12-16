@@ -5,7 +5,6 @@ import {
   FaqSection,
   HomeExploreSection,
   NeedSection,
-  PricingSection,
   ProcessSection,
   ProjectsSection,
   ProofSection,
@@ -34,7 +33,6 @@ export default function Home() {
       <ProjectsSection />
       <SmartHomeSection />
       <ProcessSection />
-      <PricingSection />
       <ProofSection />
       <HomeExploreSection />
       <FaqSection />
