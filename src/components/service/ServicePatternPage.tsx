@@ -49,10 +49,10 @@ export function ServicePatternPage({ layout }: Props) {
         </div>
 
         <div className="relative mx-auto flex min-h-[70svh] max-w-[var(--max)] flex-col justify-end px-[var(--gutter)] pb-14 md:min-h-[78svh] md:pb-20">
-          <h1 className="max-w-[16ch] font-display text-h1 font-normal leading-[1.05] tracking-[-0.02em]">
+          <h1 className="max-w-[22ch] font-display text-h1 font-normal leading-[1.05] tracking-[-0.02em] md:max-w-[28ch]">
             {layout.title}
           </h1>
-          <p className={`mt-5 max-w-[42ch] text-body ${isNight ? "text-glow" : "text-ink"}`}>
+          <p className={`mt-5 max-w-[48ch] text-body ${isNight ? "text-glow" : "text-ink"}`}>
             {layout.supporting}
           </p>
           <div className="mt-8">

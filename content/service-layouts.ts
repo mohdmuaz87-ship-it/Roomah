@@ -1,3 +1,4 @@
+import type { SeoPage } from "./seo-pages";
 import type { NavLink, ProjectImage } from "./types";
 
 export type ServiceTopic = {
@@ -10,7 +11,7 @@ export type ServiceHolisticLink = NavLink & {
 };
 
 export type ServiceLayoutContent = {
-  slug: "/interior-design" | "/smart-home";
+  slug: string;
   surface: "day" | "night";
   title: string;
   supporting: string;
@@ -29,6 +30,88 @@ export type ServiceLayoutContent = {
   storySlugs: string[];
 };
 
+/** Interior umbrella — Roomah labels only. */
+export const interiorCategoryStrip: NavLink[] = [
+  { label: "Interior design", href: "/interior-design" },
+  { label: "Luxury", href: "/luxury-interior-design" },
+  { label: "Condo", href: "/condo-interior-design" },
+  { label: "Bungalow", href: "/bungalow-interior-design" },
+  { label: "KL", href: "/interior-design-kl" },
+  { label: "Built-ins", href: "/built-in-cabinet" },
+];
+
+/** Smart-home umbrella — no third-party brand chips. */
+export const smartCategoryStrip: NavLink[] = [
+  { label: "Smart home", href: "/smart-home" },
+  { label: "System", href: "/smart-home-system" },
+  { label: "Curtains", href: "/smart-curtain" },
+  { label: "Home lift", href: "/home-lift" },
+  { label: "Guides", href: "/guides/smart-home-devices" },
+];
+
+const SMART_SLUG_PREFIXES = [
+  "/smart-home",
+  "/smart-curtain",
+  "/home-lift",
+  "/knx-smart-home",
+  "/guides/",
+];
+
+function isSmartFamily(slug: string): boolean {
+  return SMART_SLUG_PREFIXES.some(
+    (prefix) => slug === prefix || slug.startsWith(prefix),
+  );
+}
+
+/**
+ * Map a CSV SEO page into the shared Slalom-pattern service layout.
+ * Keeps H1/supporting/H2 bodies from seo-meta; Roomah category strips only.
+ */
+export function seoPageToServiceLayout(
+  page: SeoPage,
+  ctaLabel = "Start a project",
+): ServiceLayoutContent {
+  const smart = isSmartFamily(page.slug) || page.surface === "night";
+  const hero = page.images[0] ?? {
+    src: smart ? "/images/need/smart.jpg" : "/images/need/interior.jpg",
+    alt: page.title,
+    isPlaceholder: true,
+  };
+
+  return {
+    slug: page.slug,
+    surface: smart ? "night" : "day",
+    title: page.title,
+    supporting: page.supporting,
+    cta: { label: ctaLabel, href: "/contact" },
+    heroImage: hero,
+    categories: smart ? smartCategoryStrip : interiorCategoryStrip,
+    expertiseHeading: "What we cover",
+    topics: page.sections.map((section) => ({
+      title: section.heading,
+      body: section.body,
+    })),
+    softBand: smart
+      ? "Technology stays quiet until you need it — planned with the rooms it serves."
+      : "Design starts with how you live — materials, light, and flow considered as one.",
+    holisticHeading: smart
+      ? "A holistic approach combines technology with the design of the rooms"
+      : "A holistic approach combines design with the services that complete the home",
+    holisticSupporting: smart
+      ? "Explore related Roomah paths — systems, shading, lifts, and interiors — planned as one brief when it helps."
+      : "Explore related Roomah paths — locations, property types, and smart comfort — planned as one brief when it helps.",
+    holisticLinks: page.relatedLinks.map((link) => ({
+      label: link.label,
+      href: link.href,
+      note: "Continue with Roomah — calm planning around how you live.",
+    })),
+    storiesHeading: "Selected work",
+    storySlugs: smart
+      ? ["project-01", "project-03", "project-04"]
+      : ["project-01", "project-02", "project-04"],
+  };
+}
+
 export const interiorServiceLayout: ServiceLayoutContent = {
   slug: "/interior-design",
   surface: "day",
@@ -41,14 +124,7 @@ export const interiorServiceLayout: ServiceLayoutContent = {
     alt: "Bright interior living space — Roomah interior design stand-in",
     isPlaceholder: true,
   },
-  categories: [
-    { label: "Interior design", href: "/interior-design" },
-    { label: "Luxury", href: "/luxury-interior-design" },
-    { label: "Condo", href: "/condo-interior-design" },
-    { label: "Bungalow", href: "/bungalow-interior-design" },
-    { label: "KL", href: "/interior-design-kl" },
-    { label: "Built-ins", href: "/built-in-cabinet" },
-  ],
+  categories: interiorCategoryStrip,
   expertiseHeading: "Our interior design expertise",
   topics: [
     {
@@ -115,13 +191,7 @@ export const smartHomeServiceLayout: ServiceLayoutContent = {
     alt: "Apartment living room for smart-home entry — Roomah stand-in",
     isPlaceholder: true,
   },
-  categories: [
-    { label: "Smart home", href: "/smart-home" },
-    { label: "System", href: "/smart-home-system" },
-    { label: "Curtains", href: "/smart-curtain" },
-    { label: "Home lift", href: "/home-lift" },
-    { label: "Guides", href: "/guides/smart-home-devices" },
-  ],
+  categories: smartCategoryStrip,
   expertiseHeading: "Our smart home expertise",
   topics: [
     {

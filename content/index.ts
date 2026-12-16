@@ -12,7 +12,10 @@ export {
 export { getSeoPage, seoPages, seoRouteSlugs } from "./seo-pages";
 export type { SeoPage } from "./seo-pages";
 export {
+  interiorCategoryStrip,
   interiorServiceLayout,
+  seoPageToServiceLayout,
+  smartCategoryStrip,
   smartHomeServiceLayout,
 } from "./service-layouts";
 export type {
