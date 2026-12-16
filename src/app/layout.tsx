@@ -3,7 +3,7 @@ import { Instrument_Sans, Newsreader } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
-import { localBusinessJsonLd } from "@/lib/seo";
+import { localBusinessJsonLd, siteUrl } from "@/lib/seo";
 import { site } from "../../content";
 import "./globals.css";
 
@@ -26,6 +26,7 @@ const description =
   "Interior design and smart home studio for Malaysia. [BRAND] placeholder site — no invented clients or prices.";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: `${site.brand} · Interior design + smart home`,
     template: `%s · ${site.brand}`,

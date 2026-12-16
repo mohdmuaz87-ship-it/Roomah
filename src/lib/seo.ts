@@ -1,6 +1,17 @@
 import { home, site } from "../../content";
 
-const siteUrl = "https://example.com"; // [PLACEHOLDER] replace before publish
+/**
+ * Canonical origin for metadata + JSON-LD.
+ * Set `NEXT_PUBLIC_SITE_URL` before publish (no trailing slash).
+ * Default stays an explicit placeholder so we never invent a live domain.
+ */
+const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://example.com"
+).trim();
+
+/** True when the deploy still uses the placeholder host. */
+export const siteUrlIsPlaceholder =
+  !process.env.NEXT_PUBLIC_SITE_URL || siteUrl.includes("example.com");
 
 export function localBusinessJsonLd() {
   return {

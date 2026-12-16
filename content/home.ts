@@ -294,7 +294,13 @@ export const home: HomeContent = {
     supporting:
       "[SUPPORTING] Tell us the property type and what you need — design, smart home, or both. We reply on WhatsApp.",
     whatsappLabel: "WhatsApp [BRAND]",
-    whatsappHref: "https://wa.me/[WHATSAPP]",
+    /**
+     * Prefer `NEXT_PUBLIC_WHATSAPP` (digits only, e.g. 60123456789).
+     * Falls back to a visible placeholder link until set — do not invent a number.
+     */
+    whatsappHref: process.env.NEXT_PUBLIC_WHATSAPP
+      ? `https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP.replace(/\D/g, "")}`
+      : "https://wa.me/[WHATSAPP]",
     formHint: "Or use the short form on Contact — name, phone, property type, location, service, budget, key collection date.",
   },
 };
