@@ -36,3 +36,31 @@ export type FaqItem = {
   question: string;
   answer: string;
 };
+
+export type HeroSceneId = "morning" | "work" | "dinner" | "away";
+
+export type HeroScene = {
+  id: HeroSceneId;
+  label: string;
+  /** Short line for lights, curtains, climate in this scene. */
+  atmosphere: string;
+  image: {
+    src: string;
+    width: number;
+    height: number;
+    alt: string;
+    /** True until a real fixed-tripod shoot replaces this exposure edit. */
+    placeholder: true;
+  };
+};
+
+export type HeroContent = {
+  headlineBefore: string;
+  headlineItalic: string;
+  headlineAfter: string;
+  supporting: string;
+  primaryCta: NavLink;
+  secondaryCta: NavLink;
+  scenes: HeroScene[];
+  defaultSceneId: HeroSceneId;
+};

@@ -32,16 +32,18 @@ export function Header() {
     };
   }, [menuOpen]);
 
-  const headerSurface = solid || menuOpen ? "bg-stone text-ink" : "bg-transparent text-ink";
+  const overHero = !solid && !menuOpen;
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ease-[var(--ease)] ${headerSurface}`}
+      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ease-[var(--ease)] ${
+        overHero ? "bg-transparent text-glow" : "bg-stone text-ink"
+      }`}
     >
       <div className="mx-auto flex h-16 max-w-[var(--max)] items-center justify-between px-[var(--gutter)] md:h-20">
         <Link
           href="/"
-          className="font-display text-lg tracking-[-0.02em] text-ink"
+          className={`font-display text-lg tracking-[-0.02em] ${overHero ? "text-glow" : "text-ink"}`}
           onClick={() => setMenuOpen(false)}
         >
           {site.brand}
@@ -52,14 +54,22 @@ export function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className="text-small text-ink-soft transition-colors duration-300 ease-[var(--ease)] hover:text-ink"
+              className={`text-small transition-colors duration-300 ease-[var(--ease)] ${
+                overHero
+                  ? "text-glow-soft hover:text-glow"
+                  : "text-ink-soft hover:text-ink"
+              }`}
             >
               {item.label}
             </Link>
           ))}
           <Link
             href={site.cta.href}
-            className="inline-flex min-h-11 items-center justify-center border border-ink bg-ink px-4 text-small text-stone transition-colors duration-300 ease-[var(--ease)] hover:bg-transparent hover:text-ink"
+            className={`inline-flex min-h-11 items-center justify-center border px-4 text-small transition-colors duration-300 ease-[var(--ease)] ${
+              overHero
+                ? "border-glow bg-glow text-night hover:bg-transparent hover:text-glow"
+                : "border-ink bg-ink text-stone hover:bg-transparent hover:text-ink"
+            }`}
           >
             {site.cta.label}
           </Link>
@@ -67,7 +77,9 @@ export function Header() {
 
         <button
           type="button"
-          className="inline-flex min-h-11 min-w-11 items-center justify-center text-small text-ink lg:hidden"
+          className={`inline-flex min-h-11 min-w-11 items-center justify-center text-small lg:hidden ${
+            overHero ? "text-glow" : "text-ink"
+          }`}
           aria-expanded={menuOpen}
           aria-controls={menuId}
           onClick={() => setMenuOpen((open) => !open)}
@@ -78,7 +90,7 @@ export function Header() {
 
       <div
         id={menuId}
-        className={`fixed inset-0 top-16 z-40 bg-stone lg:hidden ${menuOpen ? "block" : "hidden"}`}
+        className={`fixed inset-0 top-16 z-40 bg-stone text-ink lg:hidden ${menuOpen ? "block" : "hidden"}`}
         role="dialog"
         aria-modal="true"
         aria-label="Mobile menu"
