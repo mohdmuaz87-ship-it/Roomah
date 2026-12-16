@@ -118,7 +118,6 @@ export const smartHomeServiceLayout: ServiceLayoutContent = {
   categories: [
     { label: "Smart home", href: "/smart-home" },
     { label: "System", href: "/smart-home-system" },
-    { label: "Lasting control", href: "/knx-smart-home" },
     { label: "Curtains", href: "/smart-curtain" },
     { label: "Home lift", href: "/home-lift" },
     { label: "Guides", href: "/guides/smart-home-devices" },
