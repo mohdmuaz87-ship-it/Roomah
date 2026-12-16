@@ -25,7 +25,7 @@ export function NeedSection() {
                     src={card.image.src}
                     alt={card.image.alt}
                     width={1200}
-                    height={800}
+                    height={1500}
                     sizes="(max-width: 768px) 100vw, 33vw"
                     className="aspect-[4/5] h-auto w-full object-cover transition-transform duration-700 ease-[var(--ease)] group-hover:scale-[1.03] group-focus-visible:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100 motion-reduce:group-focus-visible:scale-100"
                   />

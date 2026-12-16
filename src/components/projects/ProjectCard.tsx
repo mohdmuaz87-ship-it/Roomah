@@ -12,8 +12,8 @@ export function ProjectCard({ project }: { project: Project }) {
         <PlaceholderImage
           src={project.cover.src}
           alt={project.cover.alt}
-          width={1200}
-          height={800}
+          width={2000}
+          height={1250}
           sizes="(max-width: 640px) 100vw, 50vw"
           className="aspect-[16/10] h-auto w-full object-cover transition-transform duration-700 ease-[var(--ease)] group-hover:scale-[1.03] group-focus-visible:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100 motion-reduce:group-focus-visible:scale-100"
         />

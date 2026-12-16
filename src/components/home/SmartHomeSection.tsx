@@ -70,7 +70,7 @@ export function SmartHomeSection({ showIntro = true }: Props) {
                 src={active.image.src}
                 alt={active.image.alt}
                 width={1200}
-                height={800}
+                height={1500}
                 sizes="(max-width: 1024px) 100vw, 45vw"
                 className="aspect-[4/5] h-auto w-full object-cover"
               />
@@ -105,7 +105,8 @@ export function SmartHomeSection({ showIntro = true }: Props) {
                       src={row.image.src}
                       alt={row.image.alt}
                       width={1200}
-                      height={800}
+                      height={1500}
+                      sizes="100vw"
                       className="aspect-[4/3] h-auto w-full object-cover"
                     />
                   </div>

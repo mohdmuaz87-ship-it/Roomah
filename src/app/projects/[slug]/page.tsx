@@ -54,8 +54,8 @@ async function ProjectDetail({ params }: Props) {
           <PlaceholderImage
             src={project.cover.src}
             alt={project.cover.alt}
-            width={1600}
-            height={1000}
+            width={2000}
+            height={1250}
             priority
             sizes="100vw"
             className="aspect-[16/10] h-auto w-full object-cover"
@@ -80,8 +80,8 @@ async function ProjectDetail({ params }: Props) {
               <PlaceholderImage
                 src={project.floorPlan.src}
                 alt={project.floorPlan.alt}
-                width={1200}
-                height={900}
+                width={1600}
+                height={1200}
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="aspect-[4/3] h-auto w-full object-cover"
               />

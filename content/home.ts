@@ -23,7 +23,7 @@ export const home: HomeContent = {
           "[SCENE] Lights ease up, curtains open, climate set for the start of the day.",
         image: {
           src: "/hero/morning.jpg",
-          alt: "Placeholder hero — Morning scene (same room, exposure edit)",
+          alt: "Stand-in hero — Morning grade of one interior photo until real shoot (Unsplash)",
           isPlaceholder: true,
         },
       },
@@ -34,7 +34,7 @@ export const home: HomeContent = {
           "[SCENE] Focused light at the desk; living areas dim; climate holds steady.",
         image: {
           src: "/hero/work.jpg",
-          alt: "Placeholder hero — Work scene (same room, exposure edit)",
+          alt: "Stand-in hero — Work grade of one interior photo until real shoot (Unsplash)",
           isPlaceholder: true,
         },
       },
@@ -45,7 +45,7 @@ export const home: HomeContent = {
           "[SCENE] Warm table light, softer edges, climate tuned for the evening.",
         image: {
           src: "/hero/dinner.jpg",
-          alt: "Placeholder hero — Dinner scene (same room, exposure edit)",
+          alt: "Stand-in hero — Dinner grade of one interior photo until real shoot (Unsplash)",
           isPlaceholder: true,
         },
       },
@@ -56,7 +56,7 @@ export const home: HomeContent = {
           "[SCENE] Simulated presence, security armed, climate in away mode.",
         image: {
           src: "/hero/away.jpg",
-          alt: "Placeholder hero — Away scene (same room, exposure edit)",
+          alt: "Stand-in hero — Away grade of one interior photo until real shoot (Unsplash)",
           isPlaceholder: true,
         },
       },
@@ -75,8 +75,8 @@ export const home: HomeContent = {
           "[CARD] Layout, materials, and finishes planned around how you use the home.",
         href: "/interior-design",
         image: {
-          src: "/placeholders/need/interior.svg",
-          alt: "Placeholder photo for Design my interior",
+          src: "/images/need/interior.jpg",
+          alt: "Stock stand-in: bright interior living space (Unsplash)",
           isPlaceholder: true,
         },
       },
@@ -87,8 +87,8 @@ export const home: HomeContent = {
           "[CARD] Lighting, climate, security, and entertainment that respond to how you live.",
         href: "/smart-home",
         image: {
-          src: "/placeholders/need/smart.svg",
-          alt: "Placeholder photo for Make my home smart",
+          src: "/images/need/smart.jpg",
+          alt: "Stock stand-in: apartment living room for smart-home entry (Unsplash)",
           isPlaceholder: true,
         },
       },
@@ -99,8 +99,8 @@ export const home: HomeContent = {
           "[CARD] One plan for interior and technology so wiring and design land as one.",
         href: "/contact",
         image: {
-          src: "/placeholders/need/both.svg",
-          alt: "Placeholder photo for Do both together",
+          src: "/images/need/both.jpg",
+          alt: "Stock stand-in: modern furnished home interior (Unsplash)",
           isPlaceholder: true,
         },
       },
@@ -127,8 +127,8 @@ export const home: HomeContent = {
           "[BENEFIT] Scenes for morning, work, dinner, and away — without hunting for switches.",
         devicesNote: "[DEVICES] Brand list TBD — do not invent product names here.",
         image: {
-          src: "/placeholders/smart-home/lighting.svg",
-          alt: "Placeholder photo for smart lighting",
+          src: "/images/smart-home/lighting.jpg",
+          alt: "Stock stand-in: warm room lighting (Unsplash)",
           isPlaceholder: true,
         },
       },
@@ -139,8 +139,8 @@ export const home: HomeContent = {
           "[BENEFIT] Comfort that follows the schedule of the home, not a single thermostat fight.",
         devicesNote: "[DEVICES] Brand list TBD — do not invent product names here.",
         image: {
-          src: "/placeholders/smart-home/climate.svg",
-          alt: "Placeholder photo for climate control",
+          src: "/images/smart-home/climate.jpg",
+          alt: "Stock stand-in: comfortable interior climate context (Unsplash)",
           isPlaceholder: true,
         },
       },
@@ -151,8 +151,8 @@ export const home: HomeContent = {
           "[BENEFIT] Know who is at the door and what the home does when you leave.",
         devicesNote: "[DEVICES] Brand list TBD — do not invent product names here.",
         image: {
-          src: "/placeholders/smart-home/security.svg",
-          alt: "Placeholder photo for home security",
+          src: "/images/smart-home/security.jpg",
+          alt: "Stock stand-in: home entry and security context (Unsplash)",
           isPlaceholder: true,
         },
       },
@@ -163,8 +163,8 @@ export const home: HomeContent = {
           "[BENEFIT] Sound and screen that fit the room — ready when the evening starts.",
         devicesNote: "[DEVICES] Brand list TBD — do not invent product names here.",
         image: {
-          src: "/placeholders/smart-home/entertainment.svg",
-          alt: "Placeholder photo for entertainment",
+          src: "/images/smart-home/entertainment.jpg",
+          alt: "Stock stand-in: living room entertainment setup (Unsplash)",
           isPlaceholder: true,
         },
       },

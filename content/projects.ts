@@ -16,35 +16,35 @@ export const projects: Project[] = [
     brief:
       "[BRIEF] Interior layout and smart lighting planned together for a [PROPERTY TYPE] in [LOCATION].",
     cover: {
-      src: "/placeholders/projects/project-01-wide.svg",
-      alt: "Placeholder wide photo for [PROJECT NAME]",
+      src: "/images/projects/project-01-wide.jpg",
+      alt: "Stock stand-in wide photo for [PROJECT NAME] (Unsplash)",
       isPlaceholder: true,
     },
     floorPlan: {
-      src: "/placeholders/projects/floor-plan.svg",
-      alt: "Placeholder floor plan for [PROJECT NAME]",
+      src: "/images/projects/floor-plan.jpg",
+      alt: "Stock stand-in architectural plan imagery for [PROJECT NAME] (Unsplash)",
       isPlaceholder: true,
     },
 
     gallery: [
       {
-        src: "/placeholders/projects/project-01-medium-1.svg",
-        alt: "Placeholder medium photo 1 for [PROJECT NAME]",
+        src: "/images/projects/project-01-medium-1.jpg",
+        alt: "Stock stand-in medium photo 1 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-01-medium-2.svg",
-        alt: "Placeholder medium photo 2 for [PROJECT NAME]",
+        src: "/images/projects/project-01-medium-2.jpg",
+        alt: "Stock stand-in medium photo 2 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-01-detail-1.svg",
-        alt: "Placeholder detail photo 1 for [PROJECT NAME]",
+        src: "/images/projects/project-01-detail-1.jpg",
+        alt: "Stock stand-in detail photo 1 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-01-detail-2.svg",
-        alt: "Placeholder detail photo 2 for [PROJECT NAME]",
+        src: "/images/projects/project-01-detail-2.jpg",
+        alt: "Stock stand-in detail photo 2 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
     ],
@@ -65,35 +65,35 @@ export const projects: Project[] = [
     brief:
       "[BRIEF] Full interior for a [PROPERTY TYPE] in [LOCATION]. Smart home not included on this entry.",
     cover: {
-      src: "/placeholders/projects/project-02-wide.svg",
-      alt: "Placeholder wide photo for [PROJECT NAME]",
+      src: "/images/projects/project-02-wide.jpg",
+      alt: "Stock stand-in wide photo for [PROJECT NAME] (Unsplash)",
       isPlaceholder: true,
     },
     floorPlan: {
-      src: "/placeholders/projects/floor-plan.svg",
-      alt: "Placeholder floor plan for [PROJECT NAME]",
+      src: "/images/projects/floor-plan.jpg",
+      alt: "Stock stand-in architectural plan imagery for [PROJECT NAME] (Unsplash)",
       isPlaceholder: true,
     },
 
     gallery: [
       {
-        src: "/placeholders/projects/project-02-medium-1.svg",
-        alt: "Placeholder medium photo 1 for [PROJECT NAME]",
+        src: "/images/projects/project-02-medium-1.jpg",
+        alt: "Stock stand-in medium photo 1 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-02-medium-2.svg",
-        alt: "Placeholder medium photo 2 for [PROJECT NAME]",
+        src: "/images/projects/project-02-medium-2.jpg",
+        alt: "Stock stand-in medium photo 2 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-02-detail-1.svg",
-        alt: "Placeholder detail photo 1 for [PROJECT NAME]",
+        src: "/images/projects/project-02-detail-1.jpg",
+        alt: "Stock stand-in detail photo 1 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-02-detail-2.svg",
-        alt: "Placeholder detail photo 2 for [PROJECT NAME]",
+        src: "/images/projects/project-02-detail-2.jpg",
+        alt: "Stock stand-in detail photo 2 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
     ],
@@ -112,35 +112,35 @@ export const projects: Project[] = [
     brief:
       "[BRIEF] Smart lighting, climate, and security retrofit for a finished [PROPERTY TYPE] in [LOCATION].",
     cover: {
-      src: "/placeholders/projects/project-03-wide.svg",
-      alt: "Placeholder wide photo for [PROJECT NAME]",
+      src: "/images/projects/project-03-wide.jpg",
+      alt: "Stock stand-in wide photo for [PROJECT NAME] (Unsplash)",
       isPlaceholder: true,
     },
     floorPlan: {
-      src: "/placeholders/projects/floor-plan.svg",
-      alt: "Placeholder floor plan for [PROJECT NAME]",
+      src: "/images/projects/floor-plan.jpg",
+      alt: "Stock stand-in architectural plan imagery for [PROJECT NAME] (Unsplash)",
       isPlaceholder: true,
     },
 
     gallery: [
       {
-        src: "/placeholders/projects/project-03-medium-1.svg",
-        alt: "Placeholder medium photo 1 for [PROJECT NAME]",
+        src: "/images/projects/project-03-medium-1.jpg",
+        alt: "Stock stand-in medium photo 1 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-03-medium-2.svg",
-        alt: "Placeholder medium photo 2 for [PROJECT NAME]",
+        src: "/images/projects/project-03-medium-2.jpg",
+        alt: "Stock stand-in medium photo 2 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-03-detail-1.svg",
-        alt: "Placeholder detail photo 1 for [PROJECT NAME]",
+        src: "/images/projects/project-03-detail-1.jpg",
+        alt: "Stock stand-in detail photo 1 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-03-detail-2.svg",
-        alt: "Placeholder detail photo 2 for [PROJECT NAME]",
+        src: "/images/projects/project-03-detail-2.jpg",
+        alt: "Stock stand-in detail photo 2 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
     ],
@@ -160,35 +160,35 @@ export const projects: Project[] = [
     brief:
       "[BRIEF] Combined interior and smart-home plan for a [PROPERTY TYPE] in [LOCATION].",
     cover: {
-      src: "/placeholders/projects/project-04-wide.svg",
-      alt: "Placeholder wide photo for [PROJECT NAME]",
+      src: "/images/projects/project-04-wide.jpg",
+      alt: "Stock stand-in wide photo for [PROJECT NAME] (Unsplash)",
       isPlaceholder: true,
     },
     floorPlan: {
-      src: "/placeholders/projects/floor-plan.svg",
-      alt: "Placeholder floor plan for [PROJECT NAME]",
+      src: "/images/projects/floor-plan.jpg",
+      alt: "Stock stand-in architectural plan imagery for [PROJECT NAME] (Unsplash)",
       isPlaceholder: true,
     },
 
     gallery: [
       {
-        src: "/placeholders/projects/project-04-medium-1.svg",
-        alt: "Placeholder medium photo 1 for [PROJECT NAME]",
+        src: "/images/projects/project-04-medium-1.jpg",
+        alt: "Stock stand-in medium photo 1 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-04-medium-2.svg",
-        alt: "Placeholder medium photo 2 for [PROJECT NAME]",
+        src: "/images/projects/project-04-medium-2.jpg",
+        alt: "Stock stand-in medium photo 2 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-04-detail-1.svg",
-        alt: "Placeholder detail photo 1 for [PROJECT NAME]",
+        src: "/images/projects/project-04-detail-1.jpg",
+        alt: "Stock stand-in detail photo 1 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-04-detail-2.svg",
-        alt: "Placeholder detail photo 2 for [PROJECT NAME]",
+        src: "/images/projects/project-04-detail-2.jpg",
+        alt: "Stock stand-in detail photo 2 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
     ],
@@ -209,35 +209,35 @@ export const projects: Project[] = [
     brief:
       "[BRIEF] Interior-only refresh for a [PROPERTY TYPE] in [LOCATION].",
     cover: {
-      src: "/placeholders/projects/project-05-wide.svg",
-      alt: "Placeholder wide photo for [PROJECT NAME]",
+      src: "/images/projects/project-05-wide.jpg",
+      alt: "Stock stand-in wide photo for [PROJECT NAME] (Unsplash)",
       isPlaceholder: true,
     },
     floorPlan: {
-      src: "/placeholders/projects/floor-plan.svg",
-      alt: "Placeholder floor plan for [PROJECT NAME]",
+      src: "/images/projects/floor-plan.jpg",
+      alt: "Stock stand-in architectural plan imagery for [PROJECT NAME] (Unsplash)",
       isPlaceholder: true,
     },
 
     gallery: [
       {
-        src: "/placeholders/projects/project-05-medium-1.svg",
-        alt: "Placeholder medium photo 1 for [PROJECT NAME]",
+        src: "/images/projects/project-05-medium-1.jpg",
+        alt: "Stock stand-in medium photo 1 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-05-medium-2.svg",
-        alt: "Placeholder medium photo 2 for [PROJECT NAME]",
+        src: "/images/projects/project-05-medium-2.jpg",
+        alt: "Stock stand-in medium photo 2 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-05-detail-1.svg",
-        alt: "Placeholder detail photo 1 for [PROJECT NAME]",
+        src: "/images/projects/project-05-detail-1.jpg",
+        alt: "Stock stand-in detail photo 1 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-05-detail-2.svg",
-        alt: "Placeholder detail photo 2 for [PROJECT NAME]",
+        src: "/images/projects/project-05-detail-2.jpg",
+        alt: "Stock stand-in detail photo 2 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
     ],
@@ -253,35 +253,35 @@ export const projects: Project[] = [
     brief:
       "[BRIEF] Interior plus lighting and climate automation for a [PROPERTY TYPE] in [LOCATION].",
     cover: {
-      src: "/placeholders/projects/project-06-wide.svg",
-      alt: "Placeholder wide photo for [PROJECT NAME]",
+      src: "/images/projects/project-06-wide.jpg",
+      alt: "Stock stand-in wide photo for [PROJECT NAME] (Unsplash)",
       isPlaceholder: true,
     },
     floorPlan: {
-      src: "/placeholders/projects/floor-plan.svg",
-      alt: "Placeholder floor plan for [PROJECT NAME]",
+      src: "/images/projects/floor-plan.jpg",
+      alt: "Stock stand-in architectural plan imagery for [PROJECT NAME] (Unsplash)",
       isPlaceholder: true,
     },
 
     gallery: [
       {
-        src: "/placeholders/projects/project-06-medium-1.svg",
-        alt: "Placeholder medium photo 1 for [PROJECT NAME]",
+        src: "/images/projects/project-06-medium-1.jpg",
+        alt: "Stock stand-in medium photo 1 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-06-medium-2.svg",
-        alt: "Placeholder medium photo 2 for [PROJECT NAME]",
+        src: "/images/projects/project-06-medium-2.jpg",
+        alt: "Stock stand-in medium photo 2 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-06-detail-1.svg",
-        alt: "Placeholder detail photo 1 for [PROJECT NAME]",
+        src: "/images/projects/project-06-detail-1.jpg",
+        alt: "Stock stand-in detail photo 1 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
       {
-        src: "/placeholders/projects/project-06-detail-2.svg",
-        alt: "Placeholder detail photo 2 for [PROJECT NAME]",
+        src: "/images/projects/project-06-detail-2.jpg",
+        alt: "Stock stand-in detail photo 2 for [PROJECT NAME] (Unsplash)",
         isPlaceholder: true,
       },
     ],
