@@ -13,7 +13,10 @@ export const site: SiteContent = {
   cta: { label: "Start a project", href: "/contact" },
   footer: {
     ssm: "[SSM]",
-    address: "[ADDRESS]",
+    addressLines: [
+      "B01-09, Savannah Lifestyle Retail, Jln. BBL 2, Southville City",
+      "43800 Dengkil, Selangor",
+    ],
     phone: "[PHONE]",
     serviceAreas: [
       "[SERVICE AREA]",

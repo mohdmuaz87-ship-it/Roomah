@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useState } from "react";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { site } from "../../content";
 
 export function Header() {
@@ -67,6 +68,10 @@ export function Header() {
               {item.label}
             </Link>
           ))}
+          <WhatsAppButton
+            variant={overHero ? "hero" : "icon"}
+            showLabel={false}
+          />
           <Link
             href={site.cta.href}
             className={`inline-flex min-h-11 items-center justify-center border px-4 text-small transition-colors duration-300 ease-[var(--ease)] ${
@@ -79,17 +84,23 @@ export function Header() {
           </Link>
         </nav>
 
-        <button
-          type="button"
-          className={`inline-flex min-h-11 min-w-11 items-center justify-center text-small lg:hidden ${
-            overHero ? "text-glow" : "text-ink"
-          }`}
-          aria-expanded={menuOpen}
-          aria-controls={menuId}
-          onClick={() => setMenuOpen((open) => !open)}
-        >
-          {menuOpen ? "Close" : "Menu"}
-        </button>
+        <div className="flex items-center gap-1 lg:hidden">
+          <WhatsAppButton
+            variant={overHero ? "hero" : "icon"}
+            showLabel={false}
+          />
+          <button
+            type="button"
+            className={`inline-flex min-h-11 min-w-11 items-center justify-center text-small ${
+              overHero ? "text-glow" : "text-ink"
+            }`}
+            aria-expanded={menuOpen}
+            aria-controls={menuId}
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            {menuOpen ? "Close" : "Menu"}
+          </button>
+        </div>
       </div>
 
       <div
@@ -113,13 +124,16 @@ export function Header() {
               </li>
             ))}
           </ul>
-          <Link
-            href={site.cta.href}
-            className="inline-flex min-h-11 w-full items-center justify-center border border-ink bg-ink px-4 text-small text-stone"
-            onClick={() => setMenuOpen(false)}
-          >
-            {site.cta.label}
-          </Link>
+          <div className="flex flex-col gap-3">
+            <WhatsAppButton variant="day" />
+            <Link
+              href={site.cta.href}
+              className="inline-flex min-h-11 w-full items-center justify-center border border-ink bg-ink px-4 text-small text-stone"
+              onClick={() => setMenuOpen(false)}
+            >
+              {site.cta.label}
+            </Link>
+          </div>
         </nav>
       </div>
     </header>

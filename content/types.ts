@@ -14,7 +14,8 @@ export type SiteContent = {
   cta: NavLink;
   footer: {
     ssm: string;
-    address: string;
+    /** Two-line street address for footer / about. */
+    addressLines: [string, string];
     phone: string;
     serviceAreas: string[];
     /** Secondary service links — keep primary nav lean. */

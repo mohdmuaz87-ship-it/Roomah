@@ -24,7 +24,7 @@ export function localBusinessJsonLd() {
     telephone: site.footer.phone,
     address: {
       "@type": "PostalAddress",
-      streetAddress: site.footer.address,
+      streetAddress: site.footer.addressLines.join(", "),
       addressCountry: "MY",
     },
     areaServed: site.footer.serviceAreas.map((area) => ({

@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { home } from "../../../content";
 
 /** Night closing CTA: one sentence, short form, WhatsApp. */
@@ -59,12 +60,7 @@ export function ClosingCtaSection() {
               >
                 Send
               </button>
-              <a
-                href={closingCta.whatsappHref}
-                className="inline-flex min-h-11 items-center justify-center border border-brass-light px-5 text-small text-brass-light transition-colors duration-300 ease-[var(--ease)] hover:border-glow hover:text-glow"
-              >
-                {closingCta.whatsappLabel}
-              </a>
+              <WhatsAppButton variant="night" />
               <Link
                 href="/contact"
                 className="inline-flex min-h-11 items-center text-small text-brass-light transition-colors duration-300 ease-[var(--ease)] hover:text-glow"

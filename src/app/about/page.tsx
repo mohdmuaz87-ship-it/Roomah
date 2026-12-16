@@ -24,7 +24,9 @@ export default function AboutPage() {
           </div>
           <div>
             <dt className="text-ink">Address</dt>
-            <dd className="mt-1 text-ink-soft">{site.footer.address}</dd>
+            <dd className="mt-1 whitespace-pre-line text-ink-soft">
+              {site.footer.addressLines.join("\n")}
+            </dd>
           </div>
           <div>
             <dt className="text-ink">Phone</dt>

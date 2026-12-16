@@ -20,7 +20,7 @@ export const home: HomeContent = {
         id: "morning",
         label: "Morning",
         caption:
-          "[SCENE] Lights ease up, curtains open, climate set for the start of the day.",
+          "Lights ease up, curtains open, climate set for the start of the day.",
         image: {
           src: "/hero/morning.jpg",
           alt: "Living room by Roomah interior design company in Malaysia",
@@ -31,7 +31,7 @@ export const home: HomeContent = {
         id: "work",
         label: "Work",
         caption:
-          "[SCENE] Focused light at the desk; living areas dim; climate holds steady.",
+          "Focused light at the desk; living areas dim; climate holds steady.",
         image: {
           src: "/hero/work.jpg",
           alt: "Styled open-plan home with stone finishes and warm lighting",
@@ -42,7 +42,7 @@ export const home: HomeContent = {
         id: "dinner",
         label: "Dinner",
         caption:
-          "[SCENE] Warm table light, softer edges, climate tuned for the evening.",
+          "Warm table light, softer edges, climate tuned for the evening.",
         image: {
           src: "/hero/dinner.jpg",
           alt: "Living room by Roomah interior design company in Malaysia",
@@ -53,7 +53,7 @@ export const home: HomeContent = {
         id: "away",
         label: "Away",
         caption:
-          "[SCENE] Simulated presence, security armed, climate in away mode.",
+          "Simulated presence, security armed, climate in away mode.",
         image: {
           src: "/hero/away.jpg",
           alt: "Styled open-plan home with stone finishes and warm lighting",
@@ -267,12 +267,11 @@ export const home: HomeContent = {
       "[SUPPORTING] Tell us the property type and what you need — design, smart home, or both. We reply on WhatsApp.",
     whatsappLabel: "WhatsApp Roomah",
     /**
-     * Prefer `NEXT_PUBLIC_WHATSAPP` (digits only, e.g. 60123456789).
-     * Falls back to a visible placeholder link until set — do not invent a number.
+     * Prefer `NEXT_PUBLIC_WHATSAPP` (digits only). Defaults to Roomah’s public number.
+     * Resolved at build via `src/lib/whatsapp.ts` when imported from components;
+     * this string stays in sync for content consumers.
      */
-    whatsappHref: process.env.NEXT_PUBLIC_WHATSAPP
-      ? `https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP.replace(/\D/g, "")}`
-      : "https://wa.me/[WHATSAPP]",
+    whatsappHref: `https://wa.me/${(process.env.NEXT_PUBLIC_WHATSAPP || "60176048406").replace(/\D/g, "")}`,
     formHint: "Or use the short form on Contact — name, phone, property type, location, service, budget, key collection date.",
   },
 };

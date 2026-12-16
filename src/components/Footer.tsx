@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { site } from "../../content";
 
 export function Footer() {
@@ -10,10 +11,13 @@ export function Footer() {
         <div className="space-y-3">
           <p className="font-display text-h3 tracking-[-0.02em]">{site.brand}</p>
           <p className="text-small text-ink-soft">SSM {footer.ssm}</p>
+          <WhatsAppButton variant="day" />
         </div>
 
         <div className="space-y-3 text-small text-ink-soft">
-          <p>{footer.address}</p>
+          <p className="whitespace-pre-line">
+            {footer.addressLines.join("\n")}
+          </p>
           <p>
             <a href={`tel:${footer.phone}`} className="text-brass hover:text-ink">
               {footer.phone}
