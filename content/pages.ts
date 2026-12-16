@@ -3,7 +3,7 @@ import type { ContactFormContent, PageIntro } from "./types";
 export const interiorDesignPage: PageIntro = {
   title: "Interior design",
   supporting:
-    "Layout, materials, and finishes planned around how you live.",
+    "Designed around how you live — from the first layout choice through to the last finish.",
 };
 
 export const smartHomePage: PageIntro = {

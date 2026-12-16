@@ -72,7 +72,7 @@ export const home: HomeContent = {
         id: "interior",
         title: "Design my interior",
         description:
-          "Layout, materials, and finishes planned around how you use the home.",
+          "Designed around how you live — from the first layout choice through to the last finish.",
         href: "/interior-design",
         image: {
           src: "/images/need/interior.jpg",
