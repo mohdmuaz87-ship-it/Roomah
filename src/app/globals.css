@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  /* Day */
+  --stone: #f3eee4;
+  --stone-2: #e6ded0;
+  --ink: #1f1b16;
+  --ink-soft: #5e554a;
+  --brass: #7a5a2b;
+
+  /* Night */
+  --night: #14130f;
+  --night-2: #211f1a;
+  --glow: #f1e8d8;
+  --glow-soft: #b3a895;
+  --brass-light: #cdaa6e;
+
+  /* Type */
+  --font-display: var(--font-newsreader), Georgia, serif;
+  --font-body: var(--font-instrument-sans), system-ui, sans-serif;
+
+  --h1: clamp(2.75rem, 6vw, 5.5rem);
+  --h2: clamp(2rem, 4vw, 3.5rem);
+  --h3: clamp(1.25rem, 1.8vw, 1.625rem);
+  --body: 1.0625rem;
+  --small: 0.875rem;
+
+  --section: clamp(5rem, 10vw, 9rem);
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --max: 1360px;
+  --radius: 2px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@theme inline {
+  --color-stone: var(--stone);
+  --color-stone-2: var(--stone-2);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-brass: var(--brass);
+  --color-night: var(--night);
+  --color-night-2: var(--night-2);
+  --color-glow: var(--glow);
+  --color-glow-soft: var(--glow-soft);
+  --color-brass-light: var(--brass-light);
+
+  --font-display: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-instrument-sans), system-ui, sans-serif;
+
+  --text-h1: var(--h1);
+  --text-h2: var(--h2);
+  --text-h3: var(--h3);
+  --text-body: var(--body);
+  --text-small: var(--small);
+
+  --spacing-section: var(--section);
+  --spacing-gutter: var(--gutter);
+  --container-max: var(--max);
+  --radius-sm: var(--radius);
+  --ease-brand: var(--ease);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: var(--stone);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--body);
+  line-height: 1.6;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 3px;
+}
