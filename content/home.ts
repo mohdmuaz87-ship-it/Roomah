@@ -72,7 +72,7 @@ export const home: HomeContent = {
         id: "interior",
         title: "Design my interior",
         description:
-          "[CARD] Layout, materials, and finishes planned around how you use the home.",
+          "Layout, materials, and finishes planned around how you use the home.",
         href: "/interior-design",
         image: {
           src: "/images/need/interior.jpg",
@@ -84,7 +84,7 @@ export const home: HomeContent = {
         id: "smart",
         title: "Make my home smart",
         description:
-          "[CARD] Lighting, climate, security, and entertainment that respond to how you live.",
+          "Lighting, climate, security, and entertainment that respond to how you live.",
         href: "/smart-home",
         image: {
           src: "/images/need/smart.jpg",
@@ -96,7 +96,7 @@ export const home: HomeContent = {
         id: "both",
         title: "Do both together",
         description:
-          "[CARD] One plan for interior and technology so wiring and design land as one.",
+          "One plan for interior and technology so wiring and design land as one.",
         href: "/contact",
         image: {
           src: "/images/need/both.jpg",
@@ -110,7 +110,7 @@ export const home: HomeContent = {
   projects: {
     heading: "Selected projects",
     supporting:
-      "[SUPPORTING] Placeholder entries only — replace with real projects when available.",
+      "A first look at how Roomah shapes interiors and smart homes — more named projects soon.",
     /** Home uneven grid: row 1 = 7+5, row 2 = 4+8 → four featured. */
     featuredSlugs: ["project-01", "project-02", "project-03", "project-04"],
   },
