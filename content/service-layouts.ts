@@ -77,7 +77,7 @@ export const interiorServiceLayout: ServiceLayoutContent = {
     },
   ],
   softBand:
-    "Roomah is an interior design and smart-home studio for Malaysian homes. We keep brand facts honest — no invented awards, client counts, or years in market.",
+    "Roomah plans interiors and smart-home technology together for Malaysian homes — so light, materials, and daily routines feel considered from the first brief.",
   holisticHeading:
     "A holistic approach combines interior design with the services that bring the home to life",
   holisticSupporting:
@@ -151,7 +151,7 @@ export const smartHomeServiceLayout: ServiceLayoutContent = {
     },
   ],
   softBand:
-    "Technology should stay invisible until needed. Roomah does not invent product counts, awards, or customer tallies — only the plan that fits your home.",
+    "Technology should stay quiet until you need it. Roomah plans the system around how you live — so control feels natural in the rooms it serves.",
   holisticHeading:
     "A holistic approach combines smart systems with the design of the rooms they serve",
   holisticSupporting:
