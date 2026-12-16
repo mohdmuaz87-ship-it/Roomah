@@ -305,7 +305,7 @@ export const seoPages: SeoPage[] = [
     relatedLinks: [
       { label: "Luxury interior design", href: "/luxury-interior-design" },
       { label: "Home lift", href: "/home-lift" },
-      { label: "KNX smart home", href: "/knx-smart-home" },
+      { label: "Lasting home control", href: "/knx-smart-home" },
     ],
     surface: "day",
   },
@@ -646,7 +646,7 @@ export const seoPages: SeoPage[] = [
       },
     ],
     relatedLinks: [
-      { label: "KNX smart home", href: "/knx-smart-home" },
+      { label: "Lasting home control", href: "/knx-smart-home" },
       { label: "Smart curtains", href: "/smart-curtain" },
       { label: "Smart home devices guide", href: "/guides/smart-home-devices" },
     ],
@@ -696,7 +696,7 @@ export const seoPages: SeoPage[] = [
     ],
     relatedLinks: [
       { label: "Smart home system", href: "/smart-home-system" },
-      { label: "Home Assistant vs KNX", href: "/guides/home-assistant-vs-knx" },
+      { label: "DIY hub vs lasting systems", href: "/guides/home-assistant-vs-knx" },
       { label: "Smart curtains", href: "/smart-curtain" },
     ],
     surface: "night",
@@ -746,7 +746,7 @@ export const seoPages: SeoPage[] = [
     relatedLinks: [
       { label: "Smart home system", href: "/smart-home-system" },
       { label: "Condo interior design", href: "/condo-interior-design" },
-      { label: "KNX smart home", href: "/knx-smart-home" },
+      { label: "Lasting home control", href: "/knx-smart-home" },
     ],
     surface: "night",
   },
@@ -843,8 +843,8 @@ export const seoPages: SeoPage[] = [
     ],
     relatedLinks: [
       { label: "Smart home system", href: "/smart-home-system" },
-      { label: "KNX smart home", href: "/knx-smart-home" },
-      { label: "Home Assistant vs KNX", href: "/guides/home-assistant-vs-knx" },
+      { label: "Lasting home control", href: "/knx-smart-home" },
+      { label: "DIY hub vs lasting systems", href: "/guides/home-assistant-vs-knx" },
     ],
     surface: "night",
   },
@@ -891,7 +891,7 @@ export const seoPages: SeoPage[] = [
       },
     ],
     relatedLinks: [
-      { label: "KNX smart home", href: "/knx-smart-home" },
+      { label: "Lasting home control", href: "/knx-smart-home" },
       { label: "Smart home system", href: "/smart-home-system" },
       { label: "Smart home devices guide", href: "/guides/smart-home-devices" },
     ],

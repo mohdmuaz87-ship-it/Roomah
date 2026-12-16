@@ -118,7 +118,7 @@ export const smartHomeServiceLayout: ServiceLayoutContent = {
   categories: [
     { label: "Smart home", href: "/smart-home" },
     { label: "System", href: "/smart-home-system" },
-    { label: "KNX", href: "/knx-smart-home" },
+    { label: "Lasting control", href: "/knx-smart-home" },
     { label: "Curtains", href: "/smart-curtain" },
     { label: "Home lift", href: "/home-lift" },
     { label: "Guides", href: "/guides/smart-home-devices" },
@@ -146,8 +146,8 @@ export const smartHomeServiceLayout: ServiceLayoutContent = {
       body: "A cohesive plan for residences — reliable control that can grow with the home.",
     },
     {
-      title: "KNX for lasting control",
-      body: "A backbone for lighting, shading, and climate explained for homeowners, not engineers.",
+      title: "Lasting control for lighting, shading, and climate",
+      body: "A wired backbone planned for homeowners — reliable scenes for lighting, shading, and climate that can grow with the home.",
     },
   ],
   softBand:

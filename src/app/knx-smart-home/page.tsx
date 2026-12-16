@@ -15,5 +15,5 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return <SeoMarketingPage page={page}
-      ctaLabel="Explore KNX with Roomah" />;
+      ctaLabel="Talk to Roomah" />;
 }
