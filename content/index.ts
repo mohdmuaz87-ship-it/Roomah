@@ -11,6 +11,15 @@ export {
 } from "./pages";
 export { getSeoPage, seoPages, seoRouteSlugs } from "./seo-pages";
 export type { SeoPage } from "./seo-pages";
+export {
+  interiorServiceLayout,
+  smartHomeServiceLayout,
+} from "./service-layouts";
+export type {
+  ServiceHolisticLink,
+  ServiceLayoutContent,
+  ServiceTopic,
+} from "./service-layouts";
 export type {
   ClosingCtaContent,
   ContactFormContent,
