@@ -10,11 +10,11 @@ export const home: HomeContent = {
     headlineItalic: "how you live",
     headlineAfter: ".",
     supporting:
-      "[SUPPORTING] Interior design and smart home, planned as one for homes in [SERVICE AREA].",
+      "Interior design and smart home, planned as one for homes across Malaysia.",
     primaryCta: { label: "Start a project", href: "/contact" },
     secondaryCta: { label: "See projects", href: "/projects" },
     placeholderNote:
-      "[PLACEHOLDER] Hero scene set — one room, four lighting states — until the real shoot. Do not treat these images as final photography.",
+      "Illustrative lighting moods — the same room, four times of day.",
     scenes: [
       {
         id: "morning",
@@ -66,7 +66,7 @@ export const home: HomeContent = {
   need: {
     heading: "What do you need?",
     supporting:
-      "[SUPPORTING] Choose how you want to start — design, smart home, or both together.",
+      "Start with design, make the home smart, or bring both together in one plan.",
     cards: [
       {
         id: "interior",
