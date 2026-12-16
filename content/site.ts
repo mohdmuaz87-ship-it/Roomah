@@ -15,7 +15,14 @@ export const site: SiteContent = {
     ssm: "[SSM]",
     address: "[ADDRESS]",
     phone: "[PHONE]",
-    serviceAreas: ["[SERVICE AREA]"],
-    social: [{ label: "[SOCIAL]", href: "#" }],
+    serviceAreas: [
+      "[SERVICE AREA]",
+      "[SERVICE AREA]",
+      "[SERVICE AREA]",
+    ],
+    social: [
+      { label: "[SOCIAL]", href: "#" },
+      { label: "[SOCIAL]", href: "#" },
+    ],
   },
 };

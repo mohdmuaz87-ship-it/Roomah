@@ -23,6 +23,13 @@ export type SiteContent = {
 
 export type ProjectTag = "Interior" | "Smart home";
 
+export type ProjectImage = {
+  src: string;
+  alt: string;
+  /** True until a real project photograph replaces this stub. */
+  isPlaceholder: boolean;
+};
+
 export type Project = {
   slug: string;
   name: string;
@@ -30,6 +37,12 @@ export type Project = {
   propertyType: string;
   year: string;
   tags: ProjectTag[];
+  /** Short project brief for listing / detail pages. */
+  brief: string;
+  cover: ProjectImage;
+  gallery: ProjectImage[];
+  /** “What the home does” scene lines for project detail. */
+  homeScenes: string[];
 };
 
 export type FaqItem = {
@@ -42,19 +55,13 @@ export type HeroSceneId = "morning" | "work" | "dinner" | "away";
 export type HeroScene = {
   id: HeroSceneId;
   label: string;
-  /** Short line for lights, curtains, climate in this scene. */
-  atmosphere: string;
-  image: {
-    src: string;
-    width: number;
-    height: number;
-    alt: string;
-    /** True until a real fixed-tripod shoot replaces this exposure edit. */
-    placeholder: true;
-  };
+  /** Short line describing lights, curtains, and climate for this scene. */
+  caption: string;
+  image: ProjectImage;
 };
 
 export type HeroContent = {
+  /** H1 pieces — at most one italic phrase, in the middle. */
   headlineBefore: string;
   headlineItalic: string;
   headlineAfter: string;
@@ -62,5 +69,92 @@ export type HeroContent = {
   primaryCta: NavLink;
   secondaryCta: NavLink;
   scenes: HeroScene[];
-  defaultSceneId: HeroSceneId;
+  /** Visible note until the real four-scene shoot exists. */
+  placeholderNote: string;
+};
+
+export type NeedCard = {
+  id: string;
+  title: string;
+  description: string;
+  href: string;
+  image: ProjectImage;
+};
+
+export type SmartHomeRow = {
+  id: "lighting" | "climate" | "security" | "entertainment";
+  title: string;
+  /** Benefit-first copy; device brands last or omitted in placeholders. */
+  benefit: string;
+  devicesNote: string;
+  image: ProjectImage;
+};
+
+export type ProcessStep = {
+  number: number;
+  title: string;
+  description: string;
+  /** Who typically owns this step — placeholder-safe. */
+  who: string;
+  /** Always keep the bracketed token visible, e.g. `[DURATION]`. */
+  duration: string;
+};
+
+export type PricingTier = {
+  propertyType: string;
+  /** Always keep the bracketed token visible, e.g. `RM [AMOUNT]`. */
+  startingFrom: string;
+  note: string;
+};
+
+export type ProofContent = {
+  /** Hide the Proof section until a real client quote exists. */
+  visible: false;
+  quote: string;
+  attribution: string;
+};
+
+export type ClosingCtaContent = {
+  headline: string;
+  supporting: string;
+  whatsappLabel: string;
+  /** Placeholder WhatsApp deep link — replace `[WHATSAPP]` with a real number. */
+  whatsappHref: string;
+  formHint: string;
+};
+
+export type HomeContent = {
+  hero: HeroContent;
+  need: {
+    heading: string;
+    supporting: string;
+    cards: NeedCard[];
+  };
+  projects: {
+    heading: string;
+    supporting: string;
+    /** Slugs shown in the home uneven grid (order = grid order). */
+    featuredSlugs: string[];
+  };
+  smartHome: {
+    heading: string;
+    supporting: string;
+    rows: SmartHomeRow[];
+  };
+  process: {
+    heading: string;
+    supporting: string;
+    steps: ProcessStep[];
+  };
+  pricing: {
+    heading: string;
+    supporting: string;
+    tiers: PricingTier[];
+  };
+  proof: ProofContent;
+  faq: {
+    heading: string;
+    items: FaqItem[];
+  };
+  closingCta: ClosingCtaContent;
 };

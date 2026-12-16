@@ -10,10 +10,11 @@ import {
   useState,
   type KeyboardEvent,
 } from "react";
-import { hero } from "../../content";
+import { home } from "../../content";
 import type { HeroSceneId } from "../../content";
 
 const FADE_MS = 900;
+const hero = home.hero;
 
 function usePrefersReducedMotion() {
   const [reduced, setReduced] = useState(false);
@@ -31,13 +32,9 @@ function usePrefersReducedMotion() {
 
 export function Hero() {
   const scenes = hero.scenes;
-  const defaultIndex = Math.max(
-    0,
-    scenes.findIndex((scene) => scene.id === hero.defaultSceneId),
-  );
-  const [activeIndex, setActiveIndex] = useState(defaultIndex);
+  const [activeIndex, setActiveIndex] = useState(0);
   const [loadedIds, setLoadedIds] = useState<Set<HeroSceneId>>(
-    () => new Set([scenes[defaultIndex]?.id].filter(Boolean) as HeroSceneId[]),
+    () => new Set(scenes[0] ? [scenes[0].id] : []),
   );
   const reducedMotion = usePrefersReducedMotion();
   const groupId = useId();
@@ -49,7 +46,7 @@ export function Hero() {
 
   useEffect(() => {
     if (!active || !liveRef.current) return;
-    liveRef.current.textContent = `${active.label}. ${active.atmosphere}`;
+    liveRef.current.textContent = `${active.label}. ${active.caption}`;
   }, [active]);
 
   const selectIndex = useCallback(
@@ -64,9 +61,7 @@ export function Hero() {
         copy.add(scene.id);
         return copy;
       });
-      if (focus) {
-        radioRefs.current[next]?.focus();
-      }
+      if (focus) radioRefs.current[next]?.focus();
     },
     [scenes],
   );
@@ -94,8 +89,7 @@ export function Hero() {
     >
       <div className="absolute inset-0" aria-hidden="true">
         {scenes.map((scene, index) => {
-          const shouldRender = loadedIds.has(scene.id) || index === activeIndex;
-          if (!shouldRender) return null;
+          if (!loadedIds.has(scene.id) && index !== activeIndex) return null;
           const isActive = index === activeIndex;
           return (
             <div
@@ -111,27 +105,24 @@ export function Hero() {
               <Image
                 src={scene.image.src}
                 alt=""
-                width={scene.image.width}
-                height={scene.image.height}
-                priority={index === defaultIndex}
-                loading={index === defaultIndex ? "eager" : "lazy"}
-                fetchPriority={index === defaultIndex ? "high" : "auto"}
+                width={2400}
+                height={1600}
+                priority={index === 0}
+                loading={index === 0 ? "eager" : "lazy"}
+                fetchPriority={index === 0 ? "high" : "auto"}
                 className="h-full w-full object-cover"
                 sizes="100vw"
               />
             </div>
           );
         })}
-        {/* Flat scrim for copy contrast on light scenes — not a gradient */}
         <div className="absolute inset-0 bg-night/60" />
       </div>
 
       <div className="hero-enter relative z-10 mx-auto flex min-h-[100svh] max-w-[var(--max)] flex-col justify-end px-[var(--gutter)] pb-10 pt-28 md:pb-14">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
           <div className="max-w-[34rem]">
-            <p className="mb-3 text-small text-glow-soft">
-              Placeholder hero photos · same room, four edits
-            </p>
+            <p className="mb-3 text-small text-glow-soft">{hero.placeholderNote}</p>
             <h1
               id={`${groupId}-heading`}
               className="font-display text-h1 font-normal leading-[1.05] tracking-[-0.02em] text-glow"
@@ -158,8 +149,11 @@ export function Hero() {
           </div>
 
           <div className="w-full max-w-md lg:w-auto lg:shrink-0 lg:text-right">
-            <p id={`${groupId}-atmosphere`} className="mb-4 text-small text-glow-soft lg:max-w-sm lg:ml-auto">
-              {active?.atmosphere}
+            <p
+              id={`${groupId}-atmosphere`}
+              className="mb-4 text-small text-glow-soft lg:ml-auto lg:max-w-sm"
+            >
+              {active?.caption}
             </p>
             <div
               role="radiogroup"
