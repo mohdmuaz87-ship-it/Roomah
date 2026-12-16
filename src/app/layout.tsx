@@ -23,7 +23,7 @@ const instrumentSans = Instrument_Sans({
 });
 
 const description =
-  "Interior design and smart home studio for Malaysia. [BRAND] placeholder site — no invented clients or prices.";
+  "Interior design and smart home studio for Malaysia. Roomah placeholder site — no invented clients or prices.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

@@ -1,4 +1,4 @@
-# [BRAND] — Interior design + smart home
+# Roomah — Interior design + smart home
 
 Malaysia-market marketing site scaffold: Next.js App Router, TypeScript, Tailwind tokens from DESIGN.md, Newsreader + Instrument Sans.
 

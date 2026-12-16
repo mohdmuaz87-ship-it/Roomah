@@ -19,11 +19,11 @@ export const processPage: PageIntro = {
 };
 
 export const aboutPage: PageIntro & { body: string[] } = {
-  title: "About [BRAND]",
+  title: "About Roomah",
   supporting:
     "[SUPPORTING] Malaysia-market interior design and smart home studio. Brand facts stay as placeholders.",
   body: [
-    "[ABOUT] [BRAND] plans interiors and smart-home technology together so light, climate, and daily routines feel natural.",
+    "[ABOUT] Roomah plans interiors and smart-home technology together so light, climate, and daily routines feel natural.",
     "[ABOUT] Service areas are listed in the footer as [SERVICE AREA]. SSM number [SSM]. No invented awards, clients, or history.",
   ],
 };
@@ -37,7 +37,7 @@ export const projectsPage: PageIntro = {
 export const contactForm: ContactFormContent = {
   title: "Start a project",
   supporting:
-    "[SUPPORTING] Share only what we need for a first reply. Or WhatsApp [BRAND] via the closing CTA on the home page.",
+    "[SUPPORTING] Share only what we need for a first reply. Or WhatsApp Roomah via the closing CTA on the home page.",
   submitLabel: "Send enquiry",
   note: "[NOTE] Front-end form stub — not wired to email or CRM yet. Fields match the brief only.",
   propertyTypes: ["Condo", "Terrace", "Semi-D", "Bungalow", "[OTHER]"],

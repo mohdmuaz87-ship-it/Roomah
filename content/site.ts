@@ -2,7 +2,7 @@ import type { SiteContent } from "./types";
 
 /** Placeholder site chrome only — no invented brand facts. */
 export const site: SiteContent = {
-  brand: "[BRAND]",
+  brand: "Roomah",
   nav: [
     { label: "Projects", href: "/projects" },
     { label: "Interior design", href: "/interior-design" },

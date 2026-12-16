@@ -181,7 +181,7 @@ export const home: HomeContent = {
         title: "Consultation",
         description:
           "[STEP] Walk through how you live, the property, and whether you need design, smart home, or both.",
-        who: "[WHO] You + [BRAND] design lead",
+        who: "[WHO] You + Roomah design lead",
         duration: "[DURATION]",
       },
       {
@@ -189,7 +189,7 @@ export const home: HomeContent = {
         title: "Concept and 3D",
         description:
           "[STEP] Mood, layout, and visualisation so decisions land before build.",
-        who: "[WHO] [BRAND] design team",
+        who: "[WHO] Roomah design team",
         duration: "[DURATION]",
       },
       {
@@ -197,7 +197,7 @@ export const home: HomeContent = {
         title: "Wiring and technology plan",
         description:
           "[STEP] Circuits, points, and device plan coordinated with the interior drawings.",
-        who: "[WHO] [BRAND] + [PARTNER / ELECTRICIAN]",
+        who: "[WHO] Roomah + [PARTNER / ELECTRICIAN]",
         duration: "[DURATION]",
       },
       {
@@ -205,7 +205,7 @@ export const home: HomeContent = {
         title: "Build and install",
         description:
           "[STEP] Fit-out and technology install on site, sequenced to avoid rework.",
-        who: "[WHO] [BRAND] + contractors",
+        who: "[WHO] Roomah + contractors",
         duration: "[DURATION]",
       },
       {
@@ -213,7 +213,7 @@ export const home: HomeContent = {
         title: "Handover and training",
         description:
           "[STEP] Walkthrough of scenes and controls; what still works when the internet is down.",
-        who: "[WHO] You + [BRAND]",
+        who: "[WHO] You + Roomah",
         duration: "[DURATION]",
       },
     ],
@@ -293,7 +293,7 @@ export const home: HomeContent = {
     headline: "Ready to plan the home around how you live?",
     supporting:
       "[SUPPORTING] Tell us the property type and what you need — design, smart home, or both. We reply on WhatsApp.",
-    whatsappLabel: "WhatsApp [BRAND]",
+    whatsappLabel: "WhatsApp Roomah",
     /**
      * Prefer `NEXT_PUBLIC_WHATSAPP` (digits only, e.g. 60123456789).
      * Falls back to a visible placeholder link until set — do not invent a number.
