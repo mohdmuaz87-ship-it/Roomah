@@ -9,7 +9,7 @@ export const projects: Project[] = [
   {
     slug: "project-01",
     name: "[PROJECT NAME]",
-    location: "[LOCATION]",
+    location: "[LOCATION A]",
     propertyType: "Condo",
     year: "[YEAR]",
     tags: ["Interior", "Smart home"],
@@ -20,6 +20,12 @@ export const projects: Project[] = [
       alt: "Placeholder wide photo for [PROJECT NAME]",
       isPlaceholder: true,
     },
+    floorPlan: {
+      src: "/placeholders/projects/floor-plan.svg",
+      alt: "Placeholder floor plan for [PROJECT NAME]",
+      isPlaceholder: true,
+    },
+
     gallery: [
       {
         src: "/placeholders/projects/project-01-medium-1.svg",
@@ -52,7 +58,7 @@ export const projects: Project[] = [
   {
     slug: "project-02",
     name: "[PROJECT NAME]",
-    location: "[LOCATION]",
+    location: "[LOCATION B]",
     propertyType: "Terrace",
     year: "[YEAR]",
     tags: ["Interior"],
@@ -63,6 +69,12 @@ export const projects: Project[] = [
       alt: "Placeholder wide photo for [PROJECT NAME]",
       isPlaceholder: true,
     },
+    floorPlan: {
+      src: "/placeholders/projects/floor-plan.svg",
+      alt: "Placeholder floor plan for [PROJECT NAME]",
+      isPlaceholder: true,
+    },
+
     gallery: [
       {
         src: "/placeholders/projects/project-02-medium-1.svg",
@@ -93,7 +105,7 @@ export const projects: Project[] = [
   {
     slug: "project-03",
     name: "[PROJECT NAME]",
-    location: "[LOCATION]",
+    location: "[LOCATION A]",
     propertyType: "Semi-D",
     year: "[YEAR]",
     tags: ["Smart home"],
@@ -104,6 +116,12 @@ export const projects: Project[] = [
       alt: "Placeholder wide photo for [PROJECT NAME]",
       isPlaceholder: true,
     },
+    floorPlan: {
+      src: "/placeholders/projects/floor-plan.svg",
+      alt: "Placeholder floor plan for [PROJECT NAME]",
+      isPlaceholder: true,
+    },
+
     gallery: [
       {
         src: "/placeholders/projects/project-03-medium-1.svg",
@@ -135,7 +153,7 @@ export const projects: Project[] = [
   {
     slug: "project-04",
     name: "[PROJECT NAME]",
-    location: "[LOCATION]",
+    location: "[LOCATION C]",
     propertyType: "Bungalow",
     year: "[YEAR]",
     tags: ["Interior", "Smart home"],
@@ -146,6 +164,12 @@ export const projects: Project[] = [
       alt: "Placeholder wide photo for [PROJECT NAME]",
       isPlaceholder: true,
     },
+    floorPlan: {
+      src: "/placeholders/projects/floor-plan.svg",
+      alt: "Placeholder floor plan for [PROJECT NAME]",
+      isPlaceholder: true,
+    },
+
     gallery: [
       {
         src: "/placeholders/projects/project-04-medium-1.svg",
@@ -178,7 +202,7 @@ export const projects: Project[] = [
   {
     slug: "project-05",
     name: "[PROJECT NAME]",
-    location: "[LOCATION]",
+    location: "[LOCATION B]",
     propertyType: "Condo",
     year: "[YEAR]",
     tags: ["Interior"],
@@ -189,6 +213,12 @@ export const projects: Project[] = [
       alt: "Placeholder wide photo for [PROJECT NAME]",
       isPlaceholder: true,
     },
+    floorPlan: {
+      src: "/placeholders/projects/floor-plan.svg",
+      alt: "Placeholder floor plan for [PROJECT NAME]",
+      isPlaceholder: true,
+    },
+
     gallery: [
       {
         src: "/placeholders/projects/project-05-medium-1.svg",
@@ -216,7 +246,7 @@ export const projects: Project[] = [
   {
     slug: "project-06",
     name: "[PROJECT NAME]",
-    location: "[LOCATION]",
+    location: "[LOCATION C]",
     propertyType: "Terrace",
     year: "[YEAR]",
     tags: ["Interior", "Smart home"],
@@ -227,6 +257,12 @@ export const projects: Project[] = [
       alt: "Placeholder wide photo for [PROJECT NAME]",
       isPlaceholder: true,
     },
+    floorPlan: {
+      src: "/placeholders/projects/floor-plan.svg",
+      alt: "Placeholder floor plan for [PROJECT NAME]",
+      isPlaceholder: true,
+    },
+
     gallery: [
       {
         src: "/placeholders/projects/project-06-medium-1.svg",

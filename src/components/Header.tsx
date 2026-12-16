@@ -1,17 +1,20 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useId, useState } from "react";
 import { site } from "../../content";
 
 export function Header() {
-  const [solid, setSolid] = useState(false);
+  const pathname = usePathname();
+  const isHome = pathname === "/";
+  const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const menuId = useId();
 
   useEffect(() => {
     const onScroll = () => {
-      setSolid(window.scrollY > 80);
+      setScrolled(window.scrollY > 80);
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -32,7 +35,8 @@ export function Header() {
     };
   }, [menuOpen]);
 
-  const overHero = !solid && !menuOpen;
+  const solid = !isHome || scrolled || menuOpen;
+  const overHero = !solid;
 
   return (
     <header

@@ -1,20 +1,33 @@
 import { home } from "../../../content";
 
-export function ProcessSection() {
+type Props = {
+  /** When false, omit section H2/supporting (page already has a PageHero). */
+  showIntro?: boolean;
+};
+
+export function ProcessSection({ showIntro = true }: Props) {
   const { process } = home;
 
   return (
-    <section className="bg-stone text-ink" aria-labelledby="process-heading">
+    <section
+      className="bg-stone text-ink"
+      aria-labelledby={showIntro ? "process-heading" : undefined}
+      aria-label={showIntro ? undefined : process.heading}
+    >
       <div className="mx-auto max-w-[var(--max)] px-[var(--gutter)] py-section">
-        <h2
-          id="process-heading"
-          className="font-display text-h2 font-normal leading-[1.05] tracking-[-0.02em]"
-        >
-          {process.heading}
-        </h2>
-        <p className="mt-4 max-w-[62ch] text-body text-ink-soft">{process.supporting}</p>
+        {showIntro ? (
+          <>
+            <h2
+              id="process-heading"
+              className="font-display text-h2 font-normal leading-[1.05] tracking-[-0.02em]"
+            >
+              {process.heading}
+            </h2>
+            <p className="mt-4 max-w-[62ch] text-body text-ink-soft">{process.supporting}</p>
+          </>
+        ) : null}
 
-        <ol className="mt-12 space-y-0 border-t border-stone-2">
+        <ol className={`${showIntro ? "mt-12" : "mt-0"} space-y-0 border-t border-stone-2`}>
           {process.steps.map((step) => (
             <li
               key={step.number}

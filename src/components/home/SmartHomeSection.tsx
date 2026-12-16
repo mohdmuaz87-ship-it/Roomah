@@ -4,7 +4,11 @@ import { useId, useState } from "react";
 import { home } from "../../../content";
 import { PlaceholderImage } from "@/components/PlaceholderImage";
 
-export function SmartHomeSection() {
+type Props = {
+  showIntro?: boolean;
+};
+
+export function SmartHomeSection({ showIntro = true }: Props) {
   const { smartHome } = home;
   const [activeId, setActiveId] = useState(smartHome.rows[0]?.id ?? "lighting");
   const [openId, setOpenId] = useState<string | null>(smartHome.rows[0]?.id ?? null);
@@ -12,15 +16,23 @@ export function SmartHomeSection() {
   const active = smartHome.rows.find((row) => row.id === activeId) ?? smartHome.rows[0];
 
   return (
-    <section className="bg-night text-glow" aria-labelledby={headingId}>
+    <section
+      className="bg-night text-glow"
+      aria-labelledby={showIntro ? headingId : undefined}
+      aria-label={showIntro ? undefined : smartHome.heading}
+    >
       <div className="mx-auto max-w-[var(--max)] px-[var(--gutter)] py-section">
-        <h2
-          id={headingId}
-          className="font-display text-h2 font-normal leading-[1.05] tracking-[-0.02em]"
-        >
-          {smartHome.heading}
-        </h2>
-        <p className="mt-4 max-w-[62ch] text-body text-glow-soft">{smartHome.supporting}</p>
+        {showIntro ? (
+          <>
+            <h2
+              id={headingId}
+              className="font-display text-h2 font-normal leading-[1.05] tracking-[-0.02em]"
+            >
+              {smartHome.heading}
+            </h2>
+            <p className="mt-4 max-w-[62ch] text-body text-glow-soft">{smartHome.supporting}</p>
+          </>
+        ) : null}
 
         {/* Desktop: rows + photo swap */}
         <div className="mt-12 hidden gap-12 lg:grid lg:grid-cols-2 lg:items-start">

@@ -40,9 +40,27 @@ export type Project = {
   /** Short project brief for listing / detail pages. */
   brief: string;
   cover: ProjectImage;
+  /** Placeholder floor plan until a real drawing exists. */
+  floorPlan: ProjectImage;
   gallery: ProjectImage[];
   /** “What the home does” scene lines for project detail. */
   homeScenes: string[];
+};
+
+export type PageIntro = {
+  title: string;
+  supporting: string;
+};
+
+export type ContactFormContent = {
+  title: string;
+  supporting: string;
+  submitLabel: string;
+  /** Visible note — form is front-end only until wired. */
+  note: string;
+  propertyTypes: string[];
+  services: string[];
+  budgetRanges: string[];
 };
 
 export type FaqItem = {
