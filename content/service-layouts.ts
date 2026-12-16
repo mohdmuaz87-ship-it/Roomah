@@ -18,6 +18,11 @@ export type ServiceLayoutContent = {
   cta: NavLink;
   heroImage: ProjectImage;
   categories: NavLink[];
+  /**
+   * Href of the strip chip that should show as current.
+   * Defaults to `slug` when omitted (exact match).
+   */
+  activeCategoryHref?: string;
   expertiseHeading: string;
   topics: ServiceTopic[];
   /** Soft band without invented stats, awards, or counts. */
@@ -30,15 +35,25 @@ export type ServiceLayoutContent = {
   storySlugs: string[];
 };
 
-/** Interior umbrella — Roomah labels only. */
+/**
+ * Interior umbrella — three primary groups (not a flat mix of property/location chips).
+ * Residential hub: /interior-design (condo, bungalow, luxury, locations, styles live under it).
+ */
 export const interiorCategoryStrip: NavLink[] = [
-  { label: "Interior design", href: "/interior-design" },
-  { label: "Luxury", href: "/luxury-interior-design" },
-  { label: "Condo", href: "/condo-interior-design" },
-  { label: "Bungalow", href: "/bungalow-interior-design" },
-  { label: "KL", href: "/interior-design-kl" },
-  { label: "Built-ins", href: "/built-in-cabinet" },
+  { label: "Residential", href: "/interior-design" },
+  { label: "Commercial", href: "/office-interior-design" },
+  { label: "Built-in wardrobe", href: "/built-in-cabinet" },
 ];
+
+const COMMERCIAL_SLUGS = new Set(["/office-interior-design"]);
+const BUILTIN_SLUGS = new Set(["/built-in-cabinet"]);
+
+/** Which strip chip should appear active for an interior-family page. */
+export function resolveInteriorStripActiveHref(slug: string): string {
+  if (COMMERCIAL_SLUGS.has(slug)) return "/office-interior-design";
+  if (BUILTIN_SLUGS.has(slug)) return "/built-in-cabinet";
+  return "/interior-design";
+}
 
 /** Smart-home umbrella — no third-party brand chips. */
 export const smartCategoryStrip: NavLink[] = [
@@ -86,6 +101,9 @@ export function seoPageToServiceLayout(
     cta: { label: ctaLabel, href: "/contact" },
     heroImage: hero,
     categories: smart ? smartCategoryStrip : interiorCategoryStrip,
+    activeCategoryHref: smart
+      ? undefined
+      : resolveInteriorStripActiveHref(page.slug),
     expertiseHeading: "What we cover",
     topics: page.sections.map((section) => ({
       title: section.heading,
@@ -125,6 +143,7 @@ export const interiorServiceLayout: ServiceLayoutContent = {
     isPlaceholder: true,
   },
   categories: interiorCategoryStrip,
+  activeCategoryHref: "/interior-design",
   expertiseHeading: "Our interior design expertise",
   topics: [
     {
@@ -155,24 +174,39 @@ export const interiorServiceLayout: ServiceLayoutContent = {
   softBand:
     "Roomah plans interiors and smart-home technology together for Malaysian homes — so light, materials, and daily routines feel considered from the first brief.",
   holisticHeading:
-    "A holistic approach combines interior design with the services that bring the home to life",
+    "Residential paths — and the services that complete the home",
   holisticSupporting:
-    "Start with design alone, or plan lighting, climate, and access in the same brief so wiring and finishes land as one.",
+    "Condo, bungalow, luxury, and location pages live under Residential. Commercial and built-in wardrobes sit beside them in the strip.",
   holisticLinks: [
     {
-      label: "Smart home",
-      href: "/smart-home",
-      note: "Lighting, climate, security, and scenes planned with the rooms.",
+      label: "Condo interiors",
+      href: "/condo-interior-design",
+      note: "Compact living — light, storage, and calm in one footprint.",
     },
     {
-      label: "Home lift",
-      href: "/home-lift",
-      note: "Multi-level access coordinated with shaft, finishes, and partners.",
+      label: "Bungalow interiors",
+      href: "/bungalow-interior-design",
+      note: "Generous homes — volumes, courtyards, and calm flow across floors.",
     },
     {
-      label: "Process",
-      href: "/process",
-      note: "From consultation to handover — roles and stages kept clear.",
+      label: "Luxury interiors",
+      href: "/luxury-interior-design",
+      note: "Quiet refinement — materials, light, and proportion.",
+    },
+    {
+      label: "Interior design KL",
+      href: "/interior-design-kl",
+      note: "Kuala Lumpur homes — layouts suited to city living.",
+    },
+    {
+      label: "Commercial",
+      href: "/office-interior-design",
+      note: "Workplaces with the same restraint as homes.",
+    },
+    {
+      label: "Built-in wardrobe",
+      href: "/built-in-cabinet",
+      note: "Joinery planned around how you store and live.",
     },
   ],
   storiesHeading: "Selected work",

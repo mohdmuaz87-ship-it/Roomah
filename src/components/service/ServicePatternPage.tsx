@@ -71,7 +71,8 @@ export function ServicePatternPage({ layout }: Props) {
         <div className="mx-auto max-w-[var(--max)] px-[var(--gutter)]">
           <ul className="flex gap-1 overflow-x-auto py-3 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {layout.categories.map((item) => {
-              const active = item.href === layout.slug;
+              const activeHref = layout.activeCategoryHref ?? layout.slug;
+              const active = item.href === activeHref;
               return (
                 <li key={item.href} className="shrink-0">
                   <Link

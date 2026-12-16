@@ -14,6 +14,7 @@ export type { SeoPage } from "./seo-pages";
 export {
   interiorCategoryStrip,
   interiorServiceLayout,
+  resolveInteriorStripActiveHref,
   seoPageToServiceLayout,
   smartCategoryStrip,
   smartHomeServiceLayout,
