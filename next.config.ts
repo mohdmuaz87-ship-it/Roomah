@@ -9,13 +9,11 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
     qualities: [75, 85],
   },
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
+  // Hostinger Node sandboxes often break Turbopack worker TCP.
+  // Production uses `next build --webpack` (see package.json).
+  // Keep workerThreads as a fallback if Turbopack is ever invoked.
+  experimental: {
+    turbopackPluginRuntimeStrategy: "workerThreads",
   },
 };
 

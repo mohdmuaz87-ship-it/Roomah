@@ -6,10 +6,11 @@ import { home, site } from "../../content";
  * Default stays an explicit placeholder so we never invent a live domain.
  */
 const siteUrl = (
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://example.com"
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
+  "https://hybrid-blueviolet-parrot-16.hostingersite.com"
 ).trim();
 
-/** True when the deploy still uses the placeholder host. */
+/** True when the deploy still uses the old example.com placeholder host. */
 export const siteUrlIsPlaceholder =
   !process.env.NEXT_PUBLIC_SITE_URL || siteUrl.includes("example.com");
 
