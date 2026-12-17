@@ -2,13 +2,10 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
-  // Static HTML export for Hostinger shared hosting (upload `out/`).
-  output: "export",
   allowedDevOrigins: ["127.0.0.1", "localhost"],
-  // cacheComponents + partialPrefetching are unsupported with static export.
+  cacheComponents: true,
+  partialPrefetching: true,
   images: {
-    // Required for `output: 'export'` — no Next image optimizer on static hosts.
-    unoptimized: true,
     formats: ["image/avif", "image/webp"],
     qualities: [75, 85],
   },
