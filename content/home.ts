@@ -174,47 +174,47 @@ export const home: HomeContent = {
   process: {
     heading: "Working with an interior design company Malaysia-wide",
     supporting:
-      "[SUPPORTING] Order matters — who does what, and the usual duration as [DURATION].",
+      "Five stages, in order. We agree how you live, lock the rooms, then plan wiring before the build starts. Durations below are typical, not a guarantee.",
     steps: [
       {
         number: 1,
         title: "Consultation",
         description:
-          "[STEP] Walk through how you live, the property, and whether you need design, smart home, or both.",
-        who: "[WHO] You + Roomah design lead",
-        duration: "[DURATION]",
+          "We visit the property, talk through how you live day to day, and confirm whether you need interior design, smart home, renovation, or a mix.",
+        who: "You and a Roomah design lead",
+        duration: "Typically one site visit",
       },
       {
         number: 2,
         title: "Concept and 3D",
         description:
-          "[STEP] Mood, layout, and visualisation so decisions land before build.",
-        who: "[WHO] Roomah design team",
-        duration: "[DURATION]",
+          "Mood, layout, and 3D views so finishes, furniture, and how the rooms will feel are settled before anything is built.",
+        who: "Roomah design team, with you on reviews",
+        duration: "Typically a few weeks",
       },
       {
         number: 3,
         title: "Wiring and technology plan",
         description:
-          "[STEP] Circuits, points, and device plan coordinated with the interior drawings.",
-        who: "[WHO] Roomah + [PARTNER / ELECTRICIAN]",
-        duration: "[DURATION]",
+          "Circuits, points, lighting, climate, and device locations are drawn with the interior plans, so walls are not opened again later for cabling.",
+        who: "Roomah with the electrician",
+        duration: "Typically with the later drawings",
       },
       {
         number: 4,
         title: "Build and install",
         description:
-          "[STEP] Fit-out and technology install on site, sequenced to avoid rework.",
-        who: "[WHO] Roomah + contractors",
-        duration: "[DURATION]",
+          "Renovation, fit-out, and technology install on site, sequenced so finishes are not undone for wiring. Condo rules and site access can shift the pace.",
+        who: "Roomah with contractors",
+        duration: "Varies with property and scope",
       },
       {
         number: 5,
         title: "Handover and training",
         description:
-          "[STEP] Walkthrough of scenes and controls; what still works when the internet is down.",
-        who: "[WHO] You + Roomah",
-        duration: "[DURATION]",
+          "We walk the finished rooms with you, show the scenes and controls, and cover what still works when the internet is down.",
+        who: "You and Roomah",
+        duration: "Typically one walkthrough",
       },
     ],
   },

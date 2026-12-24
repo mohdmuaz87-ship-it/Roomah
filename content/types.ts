@@ -128,9 +128,9 @@ export type ProcessStep = {
   number: number;
   title: string;
   description: string;
-  /** Who typically owns this step — placeholder-safe. */
+  /** Who typically owns this step. */
   who: string;
-  /** Always keep the bracketed token visible, e.g. `[DURATION]`. */
+  /** Typical timing for this step — ranges only, never a guarantee. */
   duration: string;
 };
 
