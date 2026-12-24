@@ -15,7 +15,7 @@ export const smartHomePage: PageIntro = {
 export const processPage: PageIntro = {
   title: "Process",
   supporting:
-    "[SUPPORTING] The same five steps as on the home page — each marked [DURATION] until real ranges replace them.",
+    "The same five stages as on the home page. Each lists who is involved and a typical duration. Exact timing depends on property type, approvals, and scope.",
 };
 
 export const aboutPage: PageIntro & { body: string[] } = {
